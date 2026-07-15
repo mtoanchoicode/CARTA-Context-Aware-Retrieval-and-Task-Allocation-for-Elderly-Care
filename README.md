@@ -77,9 +77,9 @@ Since the pre-computed graph artifacts are included in this repository, you can 
    *Output: `enriched_environment_graph.json`*
 
 3. **Test Retrieval & Task Generation:**
-   You can test individual modules using their built-in main functions. For example, to run the task generator over the dataset:
+   We have provided a simple demonstration script that allows you to see the entire pipeline in action for a single query (without running full evaluations). You can edit the `test_query` variable inside the script to test different intents!
    ```bash
-   python task_generator.py
+   python demo_single_query.py
    ```
 
 ## Metric: Environment Constraint Satisfaction Rate (ECSR)
