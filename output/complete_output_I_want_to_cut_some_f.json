@@ -1,0 +1,81 @@
+{
+  "query": "I want to cut some fruit for a snack.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to cut fruit for a snack.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "fruit",
+      "knife",
+      "cutting board"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "cut",
+      "fruit",
+      "snack"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Knife|-01.70|+00.79|-00.22",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "Book|+00.15|+01.10|+00.62"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare fruit for a snack by cutting an apple.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the apple from its location.",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear to avoid accidents."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the knife to cut the apple into slices.",
+        "related_objects": [
+          "Knife",
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the knife carefully to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the apple slices on a plate for serving.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the plate is stable to prevent spills."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Apple slices are prepared and ready for snacking."
+  },
+  "assistant_response": "It's great that you're choosing a healthy snack! I'll assist you in cutting the fruit by retrieving the apple, slicing it up nicely, and preparing it on a plate for you. Enjoy your delicious and nutritious treat!"
+}

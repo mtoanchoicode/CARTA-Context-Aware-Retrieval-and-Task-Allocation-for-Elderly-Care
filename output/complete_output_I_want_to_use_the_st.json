@@ -1,0 +1,79 @@
+{
+  "query": "I want to use the stove burner safely.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to use the stove burner safely.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "stressed"
+    },
+    "desired_objects": [
+      "stove",
+      "burner",
+      "cooking utensils",
+      "safety equipment"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "stove",
+      "burner",
+      "safely"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Kettle|+01.04|+00.90|-02.60",
+      "Spatula|+00.38|+00.91|-02.33"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Use the stove burner safely while preparing food.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Ensure the kitchen area is clean and free of any flammable materials.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Check for any items near the stove that could catch fire."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the kettle on the stove burner and fill it with water.",
+        "related_objects": [
+          "Kettle"
+        ],
+        "effort": "medium",
+        "safety_notes": "Ensure the kettle is stable on the burner to prevent spills."
+      },
+      {
+        "task_id": 3,
+        "description": "Turn on the stove burner to heat the kettle safely.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Monitor the kettle while it heats to avoid overheating."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "The kettle is on the burner, heating safely without any hazards."
+  },
+  "assistant_response": "I understand how important safety is in the kitchen. I'll guide you through using the stove burner safely to heat the kettle. Your well-being matters, and I'm here to support you every step of the way."
+}

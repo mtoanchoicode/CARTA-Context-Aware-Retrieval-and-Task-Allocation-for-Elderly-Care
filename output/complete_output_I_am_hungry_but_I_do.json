@@ -1,0 +1,86 @@
+{
+  "query": "I am hungry but I don't want to cook anything heavy.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "User wants to eat something light without cooking heavily.",
+    "user_state": {
+      "physical": "hungry",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "light snacks",
+      "ready-to-eat meals",
+      "fruits",
+      "salads"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area",
+      "grocery store"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "hungry",
+      "not want to cook",
+      "heavy"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare a light meal using available ingredients",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Wash the lettuce and tomato to ensure they are clean for consumption.",
+        "related_objects": [
+          "Lettuce",
+          "Tomato"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure to rinse thoroughly to remove any dirt."
+      },
+      {
+        "task_id": 2,
+        "description": "Assemble a light meal by placing the washed lettuce, sliced tomato, and apple on a plate.",
+        "related_objects": [
+          "Lettuce",
+          "Tomato",
+          "Apple",
+          "Fork"
+        ],
+        "effort": "low",
+        "safety_notes": "Use the fork carefully to avoid any sharp edges."
+      },
+      {
+        "task_id": 3,
+        "description": "Serve the assembled meal on the kitchen table for the user to enjoy.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the table is clear of any obstacles."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "User has a light meal ready to eat without any heavy cooking."
+  },
+  "assistant_response": "I understand you're feeling hungry but want something light. I'll help by preparing a refreshing meal with washed lettuce, sliced tomato, and apple for you. You deserve a nourishing and satisfying meal - I'm here to support you."
+}

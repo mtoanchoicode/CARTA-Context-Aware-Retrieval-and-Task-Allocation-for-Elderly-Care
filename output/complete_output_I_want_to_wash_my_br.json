@@ -1,0 +1,86 @@
+{
+  "query": "I want to wash my breakfast dishes.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to wash breakfast dishes",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "dishes",
+      "sponge",
+      "dish soap",
+      "water"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "sink"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "wash",
+      "breakfast",
+      "dishes"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Wash breakfast dishes",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Gather necessary cleaning supplies including dish sponge and soap bottle.",
+        "related_objects": [
+          "DishSponge",
+          "SoapBottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the soap bottle is securely closed to prevent spills."
+      },
+      {
+        "task_id": 2,
+        "description": "Wash the breakfast dishes using the dish sponge and soap.",
+        "related_objects": [
+          "DishSponge",
+          "SoapBottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of sharp edges on dishes."
+      },
+      {
+        "task_id": 3,
+        "description": "Dry the washed dishes using paper towels.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is dry to prevent slipping."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "All breakfast dishes are clean and dried."
+  },
+  "assistant_response": "I know washing dishes can feel like a big task, but I'm here to help you through it! I'll guide you step by step, so you can get them all cleaned up and feel refreshed in no time. Let's tackle this together!"
+}

@@ -1,0 +1,80 @@
+{
+  "query": "I want to dry my hands after washing them.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "dry hands after washing them",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "towel",
+      "hand dryer"
+    ],
+    "desired_locations": [
+      "bathroom",
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "dry",
+      "hands",
+      "washing"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "dry hands after washing them",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve a paper towel from the PaperTowelRoll.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear of obstacles."
+      },
+      {
+        "task_id": 2,
+        "description": "Dispense a paper towel for drying hands.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the paper towel gently to avoid tearing."
+      },
+      {
+        "task_id": 3,
+        "description": "Dispose of the used paper towel in the trash bin if available.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the trash bin is accessible."
+      }
+    ],
+    "estimated_duration": "2 minutes",
+    "success_criteria": "User has dry hands after washing."
+  },
+  "assistant_response": "I understand the importance of keeping your hands dry after washing them. I'll help you by getting a paper towel for you to use, so you can dry your hands comfortably. Let me know if there's anything else I can assist you with!"
+}

@@ -1,0 +1,75 @@
+{
+  "query": "I need to put the milk back so it stays cold.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to put the milk back to keep it cold.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "milk",
+      "refrigerator"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "refrigerator"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "milk",
+      "cold"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Put the milk back to keep it cold.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the refrigerator door.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area around the refrigerator is clear."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the milk inside the refrigerator.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be careful not to spill the milk."
+      },
+      {
+        "task_id": 3,
+        "description": "Close the refrigerator door.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure nothing is in the way of the door."
+      }
+    ],
+    "estimated_duration": "2 minutes",
+    "success_criteria": "The milk is securely placed inside the refrigerator and the door is closed."
+  },
+  "assistant_response": "I understand the importance of keeping the milk cold. I'll help you put it back in the refrigerator so it stays nice and chilled. You're doing a great job staying organized!"
+}

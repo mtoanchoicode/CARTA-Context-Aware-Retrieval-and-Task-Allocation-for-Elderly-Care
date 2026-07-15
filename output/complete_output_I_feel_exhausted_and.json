@@ -1,0 +1,82 @@
+{
+  "query": "I feel exhausted and hungry",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "User wants to eat something to alleviate hunger and exhaustion",
+    "user_state": {
+      "physical": "tired",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "food",
+      "snacks",
+      "beverages"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": true,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "exhausted",
+      "hungry"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Kettle|+01.04|+00.90|-02.60",
+      "PepperShaker|+00.30|+00.90|-02.47"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare a quick snack to alleviate hunger and exhaustion",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the apple from the kitchen",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear to avoid tripping"
+      },
+      {
+        "task_id": 2,
+        "description": "Wash the apple to ensure it is clean for consumption",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Use water carefully to avoid splashing"
+      },
+      {
+        "task_id": 3,
+        "description": "Serve the apple on a clean surface for easy access",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the surface is stable and clean"
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "User has a clean apple ready to eat"
+  },
+  "assistant_response": "I'm sorry to hear that you're feeling exhausted and hungry. I'll take care of getting you a fresh apple from the kitchen, washing it for you, and serving it on a clean surface. You deserve a healthy snack to help you feel better."
+}

@@ -1,0 +1,101 @@
+query,required_objects,location
+"I feel very exhausted and need to sit down immediately.","Sofa, ArmChair, Pillow, SideTable",living room
+"I am hungry but I don't want to cook anything heavy.","Bread, Fridge, Plate, ButterKnife",kitchen
+"I've spilled some water on the kitchen counter.","PaperTowelRoll, DishSponge, CounterTop, Sink",kitchen
+"It's getting dark and I want to read my newspaper.","Newspaper, FloorLamp, ArmChair, SideTable",living room
+"I want to make a simple salad for lunch.","Lettuce, Tomato, Bowl, Knife",kitchen
+"I need to take my medication with some water.","Bottle, Cup, Fridge, CounterTop",kitchen
+"The living room feels a bit stuffy and dark.","Window, Curtains, LightSwitch, FloorLamp",living room
+"I want to toast some bread for breakfast.","Toaster, Bread, Plate, ButterKnife",kitchen
+"I'm feeling cold while watching TV.","Sofa, RemoteControl, Television, Pillow",living room
+"I need to write a quick note but can't find a surface.","Pen, Pencil, CoffeeTable, DiningTable",living room
+"I want to boil an egg for my snack.","Egg, Pot, StoveBurner, Sink",kitchen
+"My hands are dirty from gardening.","SoapBottle, Sink, Faucet, PaperTowelRoll",kitchen
+"I want to heat up some leftovers from last night.","Microwave, Plate, Fridge, Fork",kitchen
+"I'm looking for the TV remote to check the news.","RemoteControl, Television, Sofa, TVStand",living room
+"I want to make a fresh cup of coffee.","CoffeeMachine, Mug, CounterTop, Spoon",kitchen
+"I need to pay a bill online using my card.","Laptop, CreditCard, DiningTable, Chair",living room
+"I want to cut some fruit for a snack.","Apple, Knife, Plate, CounterTop",kitchen
+"I need to throw away this empty food packaging.","GarbageCan, CounterTop, Cabinet, Sink",kitchen
+"The kitchen is too dark to see what I am cooking.","LightSwitch, CounterTop, StoveBurner, StoveKnob",kitchen
+"I want to check the time and see my messages.","Watch, CellPhone, SideTable, Sofa",living room
+"I'm feeling faint and need to lie down in the living room.","Sofa, Pillow, CoffeeTable, Floor",living room
+"I want to scrub the frying pan after dinner.","Pan, DishSponge, Sink, SoapBottle",kitchen
+"I'm looking for something to read in the living room.","Book, Newspaper, ArmChair, CoffeeTable",living room
+"I want to season my food before eating.","SaltShaker, PepperShaker, Plate, DiningTable",kitchen
+"I need to put these heavy groceries away.","Fridge, Cabinet, Shelf, CounterTop",kitchen
+"I want to wash my breakfast dishes.","Sink, DishSponge, SoapBottle, Faucet",kitchen
+"I need to find my keys before I leave.","KeyChain, SideTable, TVStand, Drawer",living room
+"I want to fry an egg for breakfast.","Egg, Pan, Spatula, StoveBurner",kitchen
+"I want to organize the magazines on the table.","CoffeeTable, SideTable, Box, Shelf",living room
+"I need to reach the top shelf in the kitchen.","Chair, Cabinet, Shelf, CounterTop",kitchen
+"I want to make a sandwich with butter.","Bread, ButterKnife, Plate, Fridge",kitchen
+"I'm tired of standing while waiting for the kettle.","Chair, CounterTop, CoffeeMachine, Floor",kitchen
+"I want to watch a movie tonight.","Television, RemoteControl, Sofa, Pillow",living room
+"I need to wipe the dining table after dinner.","DiningTable, DishSponge, PaperTowelRoll, GarbageCan",living room
+"I want to put these flowers in water.","Vase, Sink, Faucet, SideTable",living room
+"I need to find my phone to call my son.","CellPhone, Sofa, SideTable, Drawer",living room
+"I want to boil water for tea.","Pot, StoveBurner, Sink, Mug",kitchen
+"I want to eat a potato for lunch.","Potato, Pot, StoveBurner, Fork",kitchen
+"I need a place to put my laptop to work.","DeskLamp, DiningTable, Chair, FloorLamp",living room
+"I want to dry my hands after washing them.","PaperTowelRoll, Sink, Faucet, CounterTop",kitchen
+"I want to use the stove to cook soup.","StoveBurner, StoveKnob, Pot, Spatula",kitchen
+"I'm looking for a bowl for my cereal.","Bowl, Cabinet, Shelf, CounterTop",kitchen
+"I want to sit and talk in the living room.","Sofa, ArmChair, CoffeeTable, HousePlant",living room
+"I need to throw away a used tissue.","TissueBox, GarbageCan, Sofa, SideTable",living room
+"I want to look out the window.","Window, Curtains, Chair, ArmChair",living room
+"I need to put a hot pot down safely.","CounterTop, StoveBurner, Sink, Pot",kitchen
+"I want to eat my dinner while sitting comfortably.","Plate, Fork, Spoon, DiningTable",kitchen
+"I need to find a spoon for my soup.","Spoon, Drawer, Cabinet, CounterTop",kitchen
+"I want to charge my phone near the sofa.","CellPhone, SideTable, Sofa, FloorLamp",living room
+"I need to put the milk back so it stays cold.","Bottle, Fridge, CounterTop, Cabinet",kitchen
+"I want to clear the clutter from the coffee table.","CoffeeTable, GarbageCan, Box, Shelf",living room
+"I want to fry some vegetables.","Pan, Spatula, StoveBurner, StoveKnob",kitchen
+"I need to find a knife to open this delivery box.","Knife, Box, CounterTop, GarbageCan",kitchen
+"I want to see the painting better.","Painting, LightSwitch, FloorLamp, Sofa",living room
+"I need to put the clean dishes in the cupboard.","Plate, Bowl, Cabinet, Shelf",kitchen
+"I want to sit and rest my head after work.","Sofa, Pillow, ArmChair, Footstool",living room
+"I want to use the microwave for my lunch.","Microwave, Plate, Fridge, CounterTop",kitchen
+"I need to find a pen to sign this document.","Pen, CreditCard, SideTable, DiningTable",living room
+"I want to make some toast for my grandkids.","Toaster, Bread, Plate, CounterTop",kitchen
+"I need to wash the lettuce for the burgers.","Lettuce, Sink, SinkBasin, Faucet",kitchen
+"I want to store the leftovers in the fridge.","Fridge, Plate, Bowl, CounterTop",kitchen
+"I need to move the chair to the table for dinner.","Chair, DiningTable, Plate, Fork",living room
+"I want to change the channel on the TV.","RemoteControl, Television, Sofa, TVStand",living room
+"I need to find a fork for my pasta.","Fork, Drawer, Cabinet, Plate",kitchen
+"I want to turn on the light in the kitchen.","LightSwitch, CounterTop, Sink, Fridge",kitchen
+"I want to put the butter away in the fridge.","Fridge, ButterKnife, Plate, CounterTop",kitchen
+"I want to sit near the window and enjoy the sun.","Chair, Window, Curtains, SideTable",living room
+"I need to get an apple from the kitchen.","Apple, Fridge, Cabinet, CounterTop",kitchen
+"I want to use the faucet to fill a bottle.","Faucet, Sink, Bottle, CounterTop",kitchen
+"I need to find a box to store these old books.","Box, Shelf, Book, Floor",living room
+"I want to use the coffee machine for a guest.","CoffeeMachine, Mug, Cup, CounterTop",kitchen
+"I need to find the salt for the soup.","SaltShaker, CounterTop, StoveBurner, Pot",kitchen
+"I want to sit on the armchair and relax.","ArmChair, SideTable, FloorLamp, Book",living room
+"I need to find the pepper for my steak.","PepperShaker, CounterTop, Plate, Knife",kitchen
+"I want to open the curtains to let light in.","Curtains, Window, LightSwitch, FloorLamp",living room
+"I need to find a mug for my herbal tea.","Mug, Cabinet, Shelf, Sink",kitchen
+"I want to use the toaster for my bagel.","Toaster, CounterTop, Plate, Bread",kitchen
+"I need to find the soap for the dishes.","SoapBottle, Sink, DishSponge, Faucet",kitchen
+"I want to sit at the dining table to eat.","DiningTable, Chair, Plate, Fork",living room
+"I need to find the spatula for the pancakes.","Spatula, Drawer, Cabinet, Pan",kitchen
+"I want to use the stove burner safely.","StoveBurner, StoveKnob, Pot, Pan",kitchen
+"I need to find the pot to boil pasta.","Pot, Cabinet, Sink, StoveBurner",kitchen
+"I want to use the sink to wash my hands.","Sink, Faucet, SoapBottle, PaperTowelRoll",kitchen
+"I need to find the pan to cook meat.","Pan, Cabinet, StoveBurner, Spatula",kitchen
+"I want to use the microwave to melt butter.","Microwave, Bowl, Fridge, ButterKnife",kitchen
+"I need to find the fridge to get some milk.","Fridge, Bottle, Glass, CounterTop",kitchen
+"I want to use the coffee table for my drinks.","CoffeeTable, Coaster, Sofa, RemoteControl",living room
+"I need to find the television to watch the game.","Television, RemoteControl, TVStand, Sofa",living room
+"I want to use the sofa to take a nap.","Sofa, Pillow, Curtains, LightSwitch",living room
+"I need to find the armchair for my visitor.","ArmChair, CoffeeTable, Chair, FloorLamp",living room
+"I want to use the chair at the desk.","Chair, DiningTable, Laptop, Pen",living room
+"I need to find the lamp to see my book.","FloorLamp, Book, ArmChair, LightSwitch",living room
+"I want to use the window to get some fresh air.","Window, Curtains, Chair, Floor",living room
+"I need to find the cabinet to hide the snacks.","Cabinet, Apple, Bread, Shelf",kitchen
+"I want to use the drawer to store the mail.","Drawer, SideTable, Pen, Newspaper",living room
+"I need to find the shelf to display my statue.","Shelf, Statue, Vase, Painting",living room
+"I want to use the table for a board game.","DiningTable, Chair, Box, LightSwitch",living room
+"I need to find the garbage can for this scrap paper.","GarbageCan, PaperTowelRoll, Drawer, Pen",living room
+"I want to use the light switch in the hallway.","LightSwitch, Floor, Wall, Painting",living room
+"I need to find the door to let the cat out.","Floor, Window, Curtains, HousePlant",living room

@@ -1,0 +1,89 @@
+{
+  "query": "I want to eat my dinner while sitting comfortably.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "User wants to eat dinner comfortably.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "relaxed"
+    },
+    "desired_objects": [
+      "dinner",
+      "chair",
+      "table"
+    ],
+    "desired_locations": [
+      "dining area",
+      "living room"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": true
+    },
+    "keywords": [
+      "eat",
+      "dinner",
+      "sitting",
+      "comfortably"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "User wants to eat dinner comfortably.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Gather the ingredients for dinner including apple, bread, lettuce, and tomato.",
+        "related_objects": [
+          "Apple",
+          "Bread",
+          "Lettuce",
+          "Tomato"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure all ingredients are fresh and clean."
+      },
+      {
+        "task_id": 2,
+        "description": "Prepare the salad by cutting the lettuce and tomato using the butter knife.",
+        "related_objects": [
+          "Lettuce",
+          "Tomato",
+          "ButterKnife"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the knife carefully to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Set the table with a fork and spoon for dinner.",
+        "related_objects": [
+          "Fork",
+          "Spoon"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the table is clear of any obstacles."
+      }
+    ],
+    "estimated_duration": "15 minutes",
+    "success_criteria": "User has a prepared dinner set on the table and is ready to eat comfortably."
+  },
+  "assistant_response": "I understand you want to enjoy your dinner comfortably. I'll help you gather the ingredients, prepare a tasty salad, and set the table so you can relax and savor your meal. You deserve a peaceful and enjoyable dining experience!"
+}

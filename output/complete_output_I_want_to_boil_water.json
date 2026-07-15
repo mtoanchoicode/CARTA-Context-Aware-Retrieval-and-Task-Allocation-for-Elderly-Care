@@ -1,0 +1,82 @@
+{
+  "query": "I want to boil water for tea.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to boil water for tea",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "kettle",
+      "stove",
+      "water"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "boil",
+      "water",
+      "tea"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Kettle|+01.04|+00.90|-02.60",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "SaltShaker|+00.35|+00.90|-02.57",
+      "Spatula|+00.38|+00.91|-02.33",
+      "Spoon|+00.98|+00.77|-02.29",
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Boil water for tea",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Fill the kettle with water.",
+        "related_objects": [
+          "Kettle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the kettle is placed on a stable surface."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the kettle on the stove and turn it on to boil the water.",
+        "related_objects": [
+          "Kettle"
+        ],
+        "effort": "low",
+        "safety_notes": "Keep the area around the stove clear of any flammable materials."
+      },
+      {
+        "task_id": 3,
+        "description": "Once the water has boiled, turn off the stove and remove the kettle carefully.",
+        "related_objects": [
+          "Kettle"
+        ],
+        "effort": "low",
+        "safety_notes": "Use oven mitts if the kettle is too hot."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Water is boiled and ready for tea preparation."
+  },
+  "assistant_response": "I understand you want to make some tea. I'll guide you through the steps to safely boil the water. Let's get that tea brewing for you!"
+}

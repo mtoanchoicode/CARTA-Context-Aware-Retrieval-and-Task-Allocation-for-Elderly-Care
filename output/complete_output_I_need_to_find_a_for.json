@@ -1,0 +1,81 @@
+{
+  "query": "I need to find a fork for my pasta.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to find a fork to eat pasta.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "fork"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "find",
+      "fork",
+      "pasta"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Fork|+00.95|+00.77|-02.37",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "Spoon|+00.98|+00.77|-02.29",
+      "SaltShaker|+00.35|+00.90|-02.57",
+      "Spatula|+00.38|+00.91|-02.33",
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "User wants to find a fork to eat pasta.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Search for the fork in the kitchen.",
+        "related_objects": [
+          "Fork"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear of obstacles while searching."
+      },
+      {
+        "task_id": 2,
+        "description": "Retrieve the fork and bring it to the user.",
+        "related_objects": [
+          "Fork"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the fork carefully to avoid any sharp edges."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the fork on the table next to the pasta.",
+        "related_objects": [
+          "Fork"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the fork is placed securely to avoid it falling."
+      }
+    ],
+    "estimated_duration": "2 minutes",
+    "success_criteria": "The fork is placed next to the pasta, ready for the user to use."
+  },
+  "assistant_response": "I understand that you need a fork for your pasta. I'll search the kitchen, find the fork, and bring it to you so you can enjoy your meal comfortably. You can always count on me to assist you with anything you need!"
+}

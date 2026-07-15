@@ -1,0 +1,75 @@
+{
+  "query": "I need to take my medication with some water.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "User wants to take medication with water",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "medication",
+      "water"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "bathroom",
+      "living room"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "medication",
+      "water"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "User wants to take medication with water",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve a glass of water from the kitchen sink.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area around the sink is clear to avoid spills."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the medication next to the glass of water.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the medication is within reach and not obstructed."
+      },
+      {
+        "task_id": 3,
+        "description": "Assist the user in taking the medication with the glass of water.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Monitor the user to ensure they take the medication safely."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "User successfully takes the medication with water."
+  },
+  "assistant_response": "Of course, I understand how important it is to take your medication. I'll make sure to get you a glass of water and place your medication right next to it. You can count on me to assist you every step of the way."
+}

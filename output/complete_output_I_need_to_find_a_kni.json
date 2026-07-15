@@ -1,0 +1,76 @@
+{
+  "query": "I need to find a knife to open this delivery box.",
+  "intent": {
+    "intent_category": "other",
+    "goal_description": "Find a knife to open a delivery box",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "knife"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "drawer",
+      "counter"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "knife",
+      "open",
+      "delivery box"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Knife|-01.70|+00.79|-00.22"
+    ],
+    "secondary": [
+      "DishSponge|-01.94|+00.75|-01.71",
+      "Lettuce|-01.81|+00.97|-00.94",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15",
+      "SoapBottle|-01.99|+00.90|-02.03"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Find a knife to open a delivery box",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the knife from its location in the kitchen.",
+        "related_objects": [
+          "Knife"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the knife carefully to avoid injury."
+      },
+      {
+        "task_id": 2,
+        "description": "Bring the knife to the delivery box location.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the knife is pointed downwards while moving."
+      },
+      {
+        "task_id": 3,
+        "description": "Use the knife to open the delivery box safely.",
+        "related_objects": [
+          "Knife"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious while cutting to avoid damaging the contents."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The delivery box is opened successfully using the knife."
+  },
+  "assistant_response": "I understand the need to open the delivery box, and I'm here to help. I'll grab the knife from the kitchen and safely open the box for you. You can count on me to make this process easier for you!"
+}

@@ -1,0 +1,76 @@
+{
+  "query": "I need to get an apple from the kitchen.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "User wants to get an apple from the kitchen.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "apple"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "apple",
+      "kitchen"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Retrieve an apple from the kitchen",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Navigate to the kitchen area where the apple is located.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear of obstacles."
+      },
+      {
+        "task_id": 2,
+        "description": "Pick up the apple from its location.",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the apple gently to avoid dropping it."
+      },
+      {
+        "task_id": 3,
+        "description": "Return to the user with the apple.",
+        "related_objects": [
+          "Apple"
+        ],
+        "effort": "low",
+        "safety_notes": "Maintain a steady pace to avoid spills or drops."
+      }
+    ],
+    "estimated_duration": "2 minutes",
+    "success_criteria": "The robot successfully delivers the apple to the user."
+  },
+  "assistant_response": "Of course! I'll head to the kitchen to grab that apple for you. I'll make sure to bring it back to you right away. Let me take care of that for you!"
+}

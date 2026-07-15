@@ -1,0 +1,80 @@
+{
+  "query": "I want to boil an egg for my snack.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to boil an egg for a snack",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "egg",
+      "pot",
+      "stove",
+      "water",
+      "timer"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "boil",
+      "egg",
+      "snack"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Egg|-02.04|+00.81|+01.24",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "Knife|-01.70|+00.79|-00.22",
+      "Book|+00.15|+01.10|+00.62"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Boil an egg for a snack",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Fill a pot with water and place it on the stove.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the stove is turned off while filling the pot."
+      },
+      {
+        "task_id": 2,
+        "description": "Add the egg to the pot once the water is filled.",
+        "related_objects": [
+          "Egg|-02.04|+00.81|+01.24"
+        ],
+        "effort": "low",
+        "safety_notes": "Be careful with the hot water when adding the egg."
+      },
+      {
+        "task_id": 3,
+        "description": "Turn on the stove to boil the water and set a timer for 10 minutes.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Monitor the pot to prevent boiling over."
+      }
+    ],
+    "estimated_duration": "12 minutes",
+    "success_criteria": "The egg is boiled and ready to eat."
+  },
+  "assistant_response": "That sounds like a delicious snack choice! I'll help you with the steps to boil the egg perfectly. You're doing a great job taking care of yourself!"
+}

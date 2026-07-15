@@ -1,0 +1,75 @@
+{
+  "query": "I need to throw away this empty food packaging.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to dispose of empty food packaging.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "trash bag",
+      "recycling bin"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "garbage area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "throw away",
+      "empty food packaging"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Dispose of empty food packaging in the kitchen.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Collect all empty food packaging from the kitchen area.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure there are no sharp objects in the packaging."
+      },
+      {
+        "task_id": 2,
+        "description": "Open the kitchen trash bin to prepare for disposal.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be cautious of any items near the bin that could fall."
+      },
+      {
+        "task_id": 3,
+        "description": "Dispose of the collected empty food packaging into the trash bin.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the packaging is fully placed in the bin to avoid spills."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "All empty food packaging is disposed of in the trash bin."
+  },
+  "assistant_response": "I understand the need to tidy up and get rid of the empty food packaging. I'll assist you by collecting them and disposing of them properly. You're doing a great job keeping your space clean and organized!"
+}

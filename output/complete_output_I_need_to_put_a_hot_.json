@@ -1,0 +1,66 @@
+{
+  "query": "I need to put a hot pot down safely.",
+  "intent": {
+    "intent_category": "other",
+    "goal_description": "safely place a hot pot down",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "hot pot",
+      "trivet",
+      "heat-resistant surface"
+    ],
+    "desired_locations": [
+      "table",
+      "countertop",
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "hot pot",
+      "safely",
+      "put down"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [],
+    "secondary": [],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "safely place a hot pot down",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "clear the countertop area where the pot will be placed",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "ensure the area is free of obstacles to prevent accidents"
+      },
+      {
+        "task_id": 2,
+        "description": "approach the designated placement area with the hot pot",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "maintain a stable grip on the pot to avoid spills"
+      },
+      {
+        "task_id": 3,
+        "description": "carefully lower the hot pot onto the cleared countertop",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "ensure the pot is placed securely to prevent it from tipping over"
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "the hot pot is placed safely on the countertop without any spills or accidents"
+  },
+  "assistant_response": "I understand how important it is to handle hot pots safely. I'll guide you through the process to ensure you can place it down securely. You've got this, and I'm here to help every step of the way!"
+}

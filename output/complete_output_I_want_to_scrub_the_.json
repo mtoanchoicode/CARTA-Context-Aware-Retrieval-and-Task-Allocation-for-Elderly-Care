@@ -1,0 +1,86 @@
+{
+  "query": "I want to scrub the frying pan after dinner.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to scrub the frying pan after dinner.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "frying pan",
+      "scrubbing brush",
+      "dish soap",
+      "sponge"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "sink"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "scrub",
+      "frying pan",
+      "dinner"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Scrub the frying pan after dinner",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Gather the necessary cleaning supplies: soap bottle and dish sponge.",
+        "related_objects": [
+          "SoapBottle",
+          "DishSponge"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear to avoid spills."
+      },
+      {
+        "task_id": 2,
+        "description": "Apply soap to the dish sponge and scrub the frying pan thoroughly.",
+        "related_objects": [
+          "SoapBottle",
+          "DishSponge"
+        ],
+        "effort": "medium",
+        "safety_notes": "Be cautious of any sharp edges on the frying pan."
+      },
+      {
+        "task_id": 3,
+        "description": "Rinse the frying pan with water and dry it with a paper towel.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "medium",
+        "safety_notes": "Ensure the pan is not too hot before rinsing."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "The frying pan is clean and dried, ready for storage."
+  },
+  "assistant_response": "I understand that cleaning the frying pan can be a bit of a task after dinner. I'll guide you through how to scrub it properly so it's nice and clean for next time. You're doing a great job taking care of things around the house!"
+}

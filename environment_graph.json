@@ -1,0 +1,6150 @@
+{
+  "nodes": {
+    "Kitchen": {
+      "type": "location"
+    },
+    "Apple|-00.47|+01.15|+00.48": {
+      "type": "object",
+      "object_type": "Apple",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Eat",
+        "Cook"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "Book|+00.15|+01.10|+00.62": {
+      "type": "object",
+      "object_type": "Book",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "affordance_candidates": [
+        "Pickup",
+        "Read",
+        "Open"
+      ],
+      "material": [
+        "Paper"
+      ]
+    },
+    "Bottle|+01.54|+00.89|-02.54": {
+      "type": "object",
+      "object_type": "Bottle",
+      "coordination": "|+01.54|+00.89|-02.54",
+      "affordance_candidates": [
+        "Pickup",
+        "Fill",
+        "Pour",
+        "Open"
+      ],
+      "material": [
+        "Glass"
+      ]
+    },
+    "Bowl|+00.27|+01.10|-00.75": {
+      "type": "receptacle",
+      "object_type": "Bowl",
+      "coordination": "|+00.27|+01.10|-00.75"
+    },
+    "Bread|-00.52|+01.17|-00.03": {
+      "type": "object",
+      "object_type": "Bread",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Eat",
+        "Cook"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "ButterKnife|-00.41|+01.11|-00.46": {
+      "type": "object",
+      "object_type": "ButterKnife",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice"
+      ],
+      "material": [
+        "Metal"
+      ]
+    },
+    "Cabinet|+00.68|+00.50|-02.20": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|+00.68|+00.50|-02.20"
+    },
+    "Cabinet|-01.18|+00.50|-02.20": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-01.18|+00.50|-02.20"
+    },
+    "Cabinet|-01.55|+00.50|+00.38": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-01.55|+00.50|+00.38"
+    },
+    "Cabinet|+00.72|+02.02|-02.46": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|+00.72|+02.02|-02.46"
+    },
+    "Cabinet|-01.85|+02.02|+00.38": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-01.85|+02.02|+00.38"
+    },
+    "Cabinet|+00.68|+02.02|-02.46": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|+00.68|+02.02|-02.46"
+    },
+    "Cabinet|-01.55|+00.50|-01.97": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-01.55|+00.50|-01.97"
+    },
+    "Cabinet|-01.69|+02.02|-02.46": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-01.69|+02.02|-02.46"
+    },
+    "Cabinet|-00.73|+02.02|-02.46": {
+      "type": "receptacle",
+      "object_type": "Cabinet",
+      "coordination": "|-00.73|+02.02|-02.46"
+    },
+    "CoffeeMachine|-01.98|+00.90|-00.19": {
+      "type": "receptacle",
+      "object_type": "CoffeeMachine",
+      "coordination": "|-01.98|+00.90|-00.19"
+    },
+    "CounterTop|+00.69|+00.95|-02.48": {
+      "type": "receptacle",
+      "object_type": "CounterTop",
+      "coordination": "|+00.69|+00.95|-02.48"
+    },
+    "CounterTop|-00.08|+01.15|00.00": {
+      "type": "receptacle",
+      "object_type": "CounterTop",
+      "coordination": "|-00.08|+01.15|00.00"
+    },
+    "CounterTop|-01.87|+00.95|-01.21": {
+      "type": "receptacle",
+      "object_type": "CounterTop",
+      "coordination": "|-01.87|+00.95|-01.21"
+    },
+    "CreditCard|-00.46|+01.10|+00.87": {
+      "type": "object",
+      "object_type": "CreditCard",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "affordance_candidates": [
+        "Pickup"
+      ],
+      "material": [
+        "Plastic"
+      ]
+    },
+    "Cup|+00.37|+01.64|-02.58": {
+      "type": "receptacle",
+      "object_type": "Cup",
+      "coordination": "|+00.37|+01.64|-02.58"
+    },
+    "DishSponge|-01.94|+00.75|-01.71": {
+      "type": "object",
+      "object_type": "DishSponge",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "affordance_candidates": [
+        "Pickup",
+        "Clean"
+      ],
+      "material": [
+        "Sponge"
+      ]
+    },
+    "Drawer|-01.56|+00.66|-00.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|-01.56|+00.66|-00.20"
+    },
+    "Drawer|+00.95|+00.83|-02.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|+00.95|+00.83|-02.20"
+    },
+    "Drawer|+00.95|+00.56|-02.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|+00.95|+00.56|-02.20"
+    },
+    "Drawer|-01.56|+00.84|+00.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|-01.56|+00.84|+00.20"
+    },
+    "Drawer|+00.95|+00.22|-02.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|+00.95|+00.22|-02.20"
+    },
+    "Drawer|+00.95|+00.71|-02.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|+00.95|+00.71|-02.20"
+    },
+    "Drawer|+00.95|+00.39|-02.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|+00.95|+00.39|-02.20"
+    },
+    "Drawer|-01.56|+00.33|-00.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|-01.56|+00.33|-00.20"
+    },
+    "Drawer|-01.56|+00.84|-00.20": {
+      "type": "receptacle",
+      "object_type": "Drawer",
+      "coordination": "|-01.56|+00.84|-00.20"
+    },
+    "Egg|-02.04|+00.81|+01.24": {
+      "type": "object",
+      "object_type": "Egg",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "affordance_candidates": [
+        "Pickup",
+        "Crack",
+        "Cook",
+        "Slice"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "Faucet|-02.15|+00.91|-01.50": {
+      "type": "device",
+      "object_type": "Faucet",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "toggleable": true,
+      "is_toggled": false
+    },
+    "Floor|+00.00|+00.00|+00.00": {
+      "type": "receptacle",
+      "object_type": "Floor",
+      "coordination": "|+00.00|+00.00|+00.00"
+    },
+    "Fork|+00.95|+00.77|-02.37": {
+      "type": "object",
+      "object_type": "Fork",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "affordance_candidates": [
+        "Pickup",
+        "Eat"
+      ],
+      "material": [
+        "Metal"
+      ]
+    },
+    "Fridge|-02.10|+00.00|+01.07": {
+      "type": "receptacle",
+      "object_type": "Fridge",
+      "coordination": "|-02.10|+00.00|+01.07"
+    },
+    "GarbageCan|-01.94|00.00|+02.03": {
+      "type": "receptacle",
+      "object_type": "GarbageCan",
+      "coordination": "|-01.94|00.00|+02.03"
+    },
+    "HousePlant|-01.95|+00.89|-02.52": {
+      "type": "static_object",
+      "object_type": "HousePlant",
+      "coordination": "|-01.95|+00.89|-02.52"
+    },
+    "Kettle|+01.04|+00.90|-02.60": {
+      "type": "object",
+      "object_type": "Kettle",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "affordance_candidates": [
+        "Pickup",
+        "Fill",
+        "Pour",
+        "Heat",
+        "Open"
+      ],
+      "material": [
+        "Metal",
+        "Plastic"
+      ]
+    },
+    "Knife|-01.70|+00.79|-00.22": {
+      "type": "object",
+      "object_type": "Knife",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Cut"
+      ],
+      "material": [
+        "Metal",
+        "Plastic"
+      ]
+    },
+    "Lettuce|-01.81|+00.97|-00.94": {
+      "type": "object",
+      "object_type": "Lettuce",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Eat"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "LightSwitch|+02.33|+01.31|-00.16": {
+      "type": "device",
+      "object_type": "LightSwitch",
+      "coordination": "|+02.33|+01.31|-00.16",
+      "toggleable": true,
+      "is_toggled": true
+    },
+    "Microwave|-00.24|+01.69|-02.53": {
+      "type": "receptacle",
+      "object_type": "Microwave",
+      "coordination": "|-00.24|+01.69|-02.53"
+    },
+    "Mug|-01.76|+00.90|-00.62": {
+      "type": "receptacle",
+      "object_type": "Mug",
+      "coordination": "|-01.76|+00.90|-00.62"
+    },
+    "Pan|+00.72|+00.90|-02.42": {
+      "type": "receptacle",
+      "object_type": "Pan",
+      "coordination": "|+00.72|+00.90|-02.42"
+    },
+    "PaperTowelRoll|-02.06|+01.01|-00.81": {
+      "type": "object",
+      "object_type": "PaperTowelRoll",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "affordance_candidates": [
+        "Pickup",
+        "Tear",
+        "Clean"
+      ],
+      "material": [
+        "Paper"
+      ]
+    },
+    "PepperShaker|+00.30|+00.90|-02.47": {
+      "type": "object",
+      "object_type": "PepperShaker",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "affordance_candidates": [
+        "Pickup",
+        "Shake",
+        "Season"
+      ],
+      "material": [
+        "Metal",
+        "Glass"
+      ]
+    },
+    "Plate|+00.96|+01.65|-02.61": {
+      "type": "receptacle",
+      "object_type": "Plate",
+      "coordination": "|+00.96|+01.65|-02.61"
+    },
+    "Pot|-01.22|+00.90|-02.36": {
+      "type": "receptacle",
+      "object_type": "Pot",
+      "coordination": "|-01.22|+00.90|-02.36"
+    },
+    "Potato|-01.66|+00.93|-02.15": {
+      "type": "object",
+      "object_type": "Potato",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Cook"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "SaltShaker|+00.35|+00.90|-02.57": {
+      "type": "object",
+      "object_type": "SaltShaker",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "affordance_candidates": [
+        "Pickup",
+        "Shake",
+        "Season"
+      ],
+      "material": [
+        "Metal",
+        "Glass"
+      ]
+    },
+    "Shelf|+01.75|+00.17|-02.56": {
+      "type": "receptacle",
+      "object_type": "Shelf",
+      "coordination": "|+01.75|+00.17|-02.56"
+    },
+    "Shelf|+01.75|+00.88|-02.56": {
+      "type": "receptacle",
+      "object_type": "Shelf",
+      "coordination": "|+01.75|+00.88|-02.56"
+    },
+    "Shelf|+01.75|+00.55|-02.56": {
+      "type": "receptacle",
+      "object_type": "Shelf",
+      "coordination": "|+01.75|+00.55|-02.56"
+    },
+    "ShelvingUnit|+01.75|+00.01|-02.56": {
+      "type": "static_object",
+      "object_type": "ShelvingUnit",
+      "coordination": "|+01.75|+00.01|-02.56"
+    },
+    "Sink|-01.90|+00.97|-01.50": {
+      "type": "receptacle",
+      "object_type": "Sink",
+      "coordination": "|-01.90|+00.97|-01.50"
+    },
+    "SinkBasin|-01.90|+00.97|-01.50": {
+      "type": "receptacle",
+      "object_type": "SinkBasin",
+      "coordination": "|-01.90|+00.97|-01.50"
+    },
+    "SoapBottle|-01.99|+00.90|-02.03": {
+      "type": "object",
+      "object_type": "SoapBottle",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "affordance_candidates": [
+        "Pickup",
+        "Pour",
+        "Clean"
+      ],
+      "material": [
+        "Glass",
+        "Metal"
+      ]
+    },
+    "Spatula|+00.38|+00.91|-02.33": {
+      "type": "object",
+      "object_type": "Spatula",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "affordance_candidates": [
+        "Pickup",
+        "Flip",
+        "Cook"
+      ],
+      "material": [
+        "Metal",
+        "Plastic"
+      ]
+    },
+    "Spoon|+00.98|+00.77|-02.29": {
+      "type": "object",
+      "object_type": "Spoon",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "affordance_candidates": [
+        "Pickup",
+        "Stir",
+        "Eat"
+      ],
+      "material": [
+        "Metal"
+      ]
+    },
+    "Statue|+01.96|+00.18|-02.54": {
+      "type": "object",
+      "object_type": "Statue",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "affordance_candidates": [
+        "Pickup",
+        "Display"
+      ],
+      "material": [
+        "Stone"
+      ]
+    },
+    "Stool|+00.70|+00.00|-00.51": {
+      "type": "receptacle",
+      "object_type": "Stool",
+      "coordination": "|+00.70|+00.00|-00.51"
+    },
+    "Stool|+00.74|+00.00|+00.56": {
+      "type": "receptacle",
+      "object_type": "Stool",
+      "coordination": "|+00.74|+00.00|+00.56"
+    },
+    "StoveBurner|-00.47|+00.92|-02.37": {
+      "type": "receptacle",
+      "object_type": "StoveBurner",
+      "coordination": "|-00.47|+00.92|-02.37"
+    },
+    "StoveBurner|-00.04|+00.92|-02.58": {
+      "type": "receptacle",
+      "object_type": "StoveBurner",
+      "coordination": "|-00.04|+00.92|-02.58"
+    },
+    "StoveBurner|-00.47|+00.92|-02.58": {
+      "type": "receptacle",
+      "object_type": "StoveBurner",
+      "coordination": "|-00.47|+00.92|-02.58"
+    },
+    "StoveBurner|-00.04|+00.92|-02.37": {
+      "type": "receptacle",
+      "object_type": "StoveBurner",
+      "coordination": "|-00.04|+00.92|-02.37"
+    },
+    "StoveKnob|-00.48|+00.88|-02.19": {
+      "type": "device",
+      "object_type": "StoveKnob",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "toggleable": true,
+      "is_toggled": false
+    },
+    "StoveKnob|-00.02|+00.88|-02.19": {
+      "type": "device",
+      "object_type": "StoveKnob",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "toggleable": true,
+      "is_toggled": false
+    },
+    "StoveKnob|-00.33|+00.88|-02.19": {
+      "type": "device",
+      "object_type": "StoveKnob",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "toggleable": true,
+      "is_toggled": false
+    },
+    "StoveKnob|-00.18|+00.88|-02.19": {
+      "type": "device",
+      "object_type": "StoveKnob",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "toggleable": true,
+      "is_toggled": false
+    },
+    "Toaster|-01.84|+00.90|+00.13": {
+      "type": "receptacle",
+      "object_type": "Toaster",
+      "coordination": "|-01.84|+00.90|+00.13"
+    },
+    "Tomato|-00.39|+01.14|-00.81": {
+      "type": "object",
+      "object_type": "Tomato",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "affordance_candidates": [
+        "Pickup",
+        "Slice",
+        "Eat",
+        "Cook"
+      ],
+      "material": [
+        "Food"
+      ]
+    },
+    "Vase|+01.56|+00.56|-02.50": {
+      "type": "object",
+      "object_type": "Vase",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "affordance_candidates": [
+        "Pickup",
+        "Fill",
+        "Display"
+      ],
+      "material": [
+        "Ceramic"
+      ]
+    },
+    "Vase|+01.99|+00.56|-02.49": {
+      "type": "object",
+      "object_type": "Vase",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "affordance_candidates": [
+        "Pickup",
+        "Fill",
+        "Display"
+      ],
+      "material": [
+        "Glass"
+      ]
+    },
+    "Window|-02.23|+01.43|-01.20": {
+      "type": "static_object",
+      "object_type": "Window",
+      "coordination": "|-02.23|+01.43|-01.20"
+    },
+    "WineBottle|-01.00|+01.65|-02.58": {
+      "type": "object",
+      "object_type": "WineBottle",
+      "coordination": "|-01.00|+01.65|-02.58",
+      "affordance_candidates": [
+        "Pickup",
+        "Pour",
+        "Open",
+        "Fill"
+      ],
+      "material": [
+        "Glass"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "Bottle|+01.54|+00.89|-02.54",
+      "coordination": "|+01.54|+00.89|-02.54",
+      "relation": "on_top_of",
+      "target": "Shelf|+01.75|+00.88|-02.56"
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "Cup|+00.37|+01.64|-02.58",
+      "coordination": "|+00.37|+01.64|-02.58",
+      "relation": "on_top_of",
+      "target": "Cabinet|+00.68|+02.02|-02.46"
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "on_top_of",
+      "target": "Cabinet|-01.55|+00.50|-01.97"
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "on_top_of",
+      "target": "Fridge|-02.10|+00.00|+01.07"
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "on_top_of",
+      "target": "Drawer|+00.95|+00.83|-02.20"
+    },
+    {
+      "source": "Fridge|-02.10|+00.00|+01.07",
+      "coordination": "|-02.10|+00.00|+01.07",
+      "relation": "on_top_of",
+      "target": "Floor|+00.00|+00.00|+00.00"
+    },
+    {
+      "source": "GarbageCan|-01.94|00.00|+02.03",
+      "coordination": "|-01.94|00.00|+02.03",
+      "relation": "on_top_of",
+      "target": "Floor|+00.00|+00.00|+00.00"
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "on_top_of",
+      "target": "CounterTop|+00.69|+00.95|-02.48"
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "on_top_of",
+      "target": "Drawer|-01.56|+00.84|-00.20"
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "on_top_of",
+      "target": "CounterTop|+00.69|+00.95|-02.48"
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "on_top_of",
+      "target": "CounterTop|+00.69|+00.95|-02.48"
+    },
+    {
+      "source": "Plate|+00.96|+01.65|-02.61",
+      "coordination": "|+00.96|+01.65|-02.61",
+      "relation": "on_top_of",
+      "target": "Cabinet|+00.72|+02.02|-02.46"
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "on_top_of",
+      "target": "CounterTop|+00.69|+00.95|-02.48"
+    },
+    {
+      "source": "ShelvingUnit|+01.75|+00.01|-02.56",
+      "coordination": "|+01.75|+00.01|-02.56",
+      "relation": "on_top_of",
+      "target": "Floor|+00.00|+00.00|+00.00"
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "on_top_of",
+      "target": "CounterTop|+00.69|+00.95|-02.48"
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "on_top_of",
+      "target": "Drawer|+00.95|+00.83|-02.20"
+    },
+    {
+      "source": "Statue|+01.96|+00.18|-02.54",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "relation": "on_top_of",
+      "target": "Shelf|+01.75|+00.17|-02.56"
+    },
+    {
+      "source": "Stool|+00.70|+00.00|-00.51",
+      "coordination": "|+00.70|+00.00|-00.51",
+      "relation": "on_top_of",
+      "target": "Floor|+00.00|+00.00|+00.00"
+    },
+    {
+      "source": "Stool|+00.74|+00.00|+00.56",
+      "coordination": "|+00.74|+00.00|+00.56",
+      "relation": "on_top_of",
+      "target": "Floor|+00.00|+00.00|+00.00"
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "controls",
+      "target": "StoveBurner|-00.47|+00.92|-02.37"
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "controls",
+      "target": "StoveBurner|-00.04|+00.92|-02.37"
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "controls",
+      "target": "StoveBurner|-00.47|+00.92|-02.58"
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "controls",
+      "target": "StoveBurner|-00.04|+00.92|-02.58"
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "on_top_of",
+      "target": "CounterTop|-01.87|+00.95|-01.21"
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "on_top_of",
+      "target": "CounterTop|-00.08|+01.15|00.00"
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "on_top_of",
+      "target": "Shelf|+01.75|+00.55|-02.56"
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "on_top_of",
+      "target": "Shelf|+01.75|+00.55|-02.56"
+    },
+    {
+      "source": "WineBottle|-01.00|+01.65|-02.58",
+      "coordination": "|-01.00|+01.65|-02.58",
+      "relation": "on_top_of",
+      "target": "Cabinet|-00.73|+02.02|-02.46"
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.0539
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.0539
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.0721
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.0721
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.39
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.39
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.051
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.051
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.23
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.23
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4876
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.4876
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.23
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.23
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4876
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.4876
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.2702
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.2702
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.3041
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.3041
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3962
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.3962
+    },
+    {
+      "source": "Apple|-00.47|+01.15|+00.48",
+      "coordination": "|-00.47|+01.15|+00.48",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.0806
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "Apple|-00.47|+01.15|+00.48",
+      "distance": 0.0806
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.12
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.12
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.2354
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.2354
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.25
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.25
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.2828
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.2828
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.2983
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.2983
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.2617
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.2617
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.2617
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.2617
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.278
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.278
+    },
+    {
+      "source": "Book|+00.15|+01.10|+00.62",
+      "coordination": "|+00.15|+01.10|+00.62",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3966
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Book|+00.15|+01.10|+00.62",
+      "distance": 0.3966
+    },
+    {
+      "source": "Bottle|+01.54|+00.89|-02.54",
+      "coordination": "|+01.54|+00.89|-02.54",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.88|-02.56",
+      "distance": 0.2102
+    },
+    {
+      "source": "Shelf|+01.75|+00.88|-02.56",
+      "coordination": "|+01.75|+00.88|-02.56",
+      "relation": "nearby",
+      "target": "Bottle|+01.54|+00.89|-02.54",
+      "distance": 0.2102
+    },
+    {
+      "source": "Bottle|+01.54|+00.89|-02.54",
+      "coordination": "|+01.54|+00.89|-02.54",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.3996
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Bottle|+01.54|+00.89|-02.54",
+      "distance": 0.3996
+    },
+    {
+      "source": "Bottle|+01.54|+00.89|-02.54",
+      "coordination": "|+01.54|+00.89|-02.54",
+      "relation": "nearby",
+      "target": "Vase|+01.56|+00.56|-02.50",
+      "distance": 0.3306
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "nearby",
+      "target": "Bottle|+01.54|+00.89|-02.54",
+      "distance": 0.3306
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.446
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.446
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.3536
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.3536
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.4924
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.4924
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.2022
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.2022
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.2154
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.2154
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.2195
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.2195
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.3585
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.3585
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.3585
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.3585
+    },
+    {
+      "source": "Bowl|+00.27|+01.10|-00.75",
+      "coordination": "|+00.27|+01.10|-00.75",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.364
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Bowl|+00.27|+01.10|-00.75",
+      "distance": 0.364
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.1253
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.1253
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4405
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.4405
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.0922
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.0922
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.255
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.255
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.255
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.255
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.2927
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.3467
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.3467
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.4469
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.4469
+    },
+    {
+      "source": "Bread|-00.52|+01.17|-00.03",
+      "coordination": "|-00.52|+01.17|-00.03",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.1334
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "Bread|-00.52|+01.17|-00.03",
+      "distance": 0.1334
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.3324
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.3324
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.051
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.051
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.1992
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.1992
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4159
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.4159
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.1992
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.1992
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4159
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.4159
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.2404
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.2404
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4528
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.4528
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.2435
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.2435
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3253
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.3253
+    },
+    {
+      "source": "ButterKnife|-00.41|+01.11|-00.46",
+      "coordination": "|-00.41|+01.11|-00.46",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.0361
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "ButterKnife|-00.41|+01.11|-00.46",
+      "distance": 0.0361
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.4501
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.4501
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.4264
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.4264
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.2766
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.2766
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.389
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.389
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.3421
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.3421
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.2915
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.2915
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.3818
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.3818
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.402
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.402
+    },
+    {
+      "source": "Cabinet|+00.68|+00.50|-02.20",
+      "coordination": "|+00.68|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.4036
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+00.50|-02.20",
+      "distance": 0.4036
+    },
+    {
+      "source": "Cabinet|-01.18|+00.50|-02.20",
+      "coordination": "|-01.18|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.37
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Cabinet|-01.18|+00.50|-02.20",
+      "distance": 0.37
+    },
+    {
+      "source": "Cabinet|-01.18|+00.50|-02.20",
+      "coordination": "|-01.18|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.37
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Cabinet|-01.18|+00.50|-02.20",
+      "distance": 0.37
+    },
+    {
+      "source": "Cabinet|-01.18|+00.50|-02.20",
+      "coordination": "|-01.18|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4123
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.18|+00.50|-02.20",
+      "distance": 0.4123
+    },
+    {
+      "source": "Cabinet|-01.18|+00.50|-02.20",
+      "coordination": "|-01.18|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.33|-00.20",
+      "distance": 0.4163
+    },
+    {
+      "source": "Drawer|-01.56|+00.33|-00.20",
+      "coordination": "|-01.56|+00.33|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.18|+00.50|-02.20",
+      "distance": 0.4163
+    },
+    {
+      "source": "Cabinet|-01.18|+00.50|-02.20",
+      "coordination": "|-01.18|+00.50|-02.20",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.402
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Cabinet|-01.18|+00.50|-02.20",
+      "distance": 0.402
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.0
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.0
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.4632
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.4632
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.1603
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.1603
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3401
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.3401
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.33|-00.20",
+      "distance": 0.1703
+    },
+    {
+      "source": "Drawer|-01.56|+00.33|-00.20",
+      "coordination": "|-01.56|+00.33|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.1703
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3401
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.3401
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.3265
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.3265
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.4518
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.4518
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.4438
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.4438
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|+00.38",
+      "coordination": "|-01.55|+00.50|+00.38",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.4941
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|+00.38",
+      "distance": 0.4941
+    },
+    {
+      "source": "Cabinet|+00.72|+02.02|-02.46",
+      "coordination": "|+00.72|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+02.02|-02.46",
+      "distance": 0.04
+    },
+    {
+      "source": "Cabinet|+00.68|+02.02|-02.46",
+      "coordination": "|+00.68|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Cabinet|+00.72|+02.02|-02.46",
+      "distance": 0.04
+    },
+    {
+      "source": "Cabinet|+00.72|+02.02|-02.46",
+      "coordination": "|+00.72|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Plate|+00.96|+01.65|-02.61",
+      "distance": 0.441
+    },
+    {
+      "source": "Plate|+00.96|+01.65|-02.61",
+      "coordination": "|+00.96|+01.65|-02.61",
+      "relation": "nearby",
+      "target": "Cabinet|+00.72|+02.02|-02.46",
+      "distance": 0.441
+    },
+    {
+      "source": "Cabinet|-01.85|+02.02|+00.38",
+      "coordination": "|-01.85|+02.02|+00.38",
+      "relation": "nearby",
+      "target": "Cabinet|-01.69|+02.02|-02.46",
+      "distance": 0.16
+    },
+    {
+      "source": "Cabinet|-01.69|+02.02|-02.46",
+      "coordination": "|-01.69|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Cabinet|-01.85|+02.02|+00.38",
+      "distance": 0.16
+    },
+    {
+      "source": "Cabinet|+00.68|+02.02|-02.46",
+      "coordination": "|+00.68|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Cup|+00.37|+01.64|-02.58",
+      "distance": 0.4904
+    },
+    {
+      "source": "Cup|+00.37|+01.64|-02.58",
+      "coordination": "|+00.37|+01.64|-02.58",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+02.02|-02.46",
+      "distance": 0.4904
+    },
+    {
+      "source": "Cabinet|+00.68|+02.02|-02.46",
+      "coordination": "|+00.68|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "Plate|+00.96|+01.65|-02.61",
+      "distance": 0.464
+    },
+    {
+      "source": "Plate|+00.96|+01.65|-02.61",
+      "coordination": "|+00.96|+01.65|-02.61",
+      "relation": "nearby",
+      "target": "Cabinet|+00.68|+02.02|-02.46",
+      "distance": 0.464
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.4632
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.4632
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.1603
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.1603
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3401
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.3401
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.33|-00.20",
+      "distance": 0.1703
+    },
+    {
+      "source": "Drawer|-01.56|+00.33|-00.20",
+      "coordination": "|-01.56|+00.33|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.1703
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3401
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.3401
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.3265
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.3265
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.4518
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.4518
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.4438
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.4438
+    },
+    {
+      "source": "Cabinet|-01.55|+00.50|-01.97",
+      "coordination": "|-01.55|+00.50|-01.97",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.4941
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Cabinet|-01.55|+00.50|-01.97",
+      "distance": 0.4941
+    },
+    {
+      "source": "Cabinet|-00.73|+02.02|-02.46",
+      "coordination": "|-00.73|+02.02|-02.46",
+      "relation": "nearby",
+      "target": "WineBottle|-01.00|+01.65|-02.58",
+      "distance": 0.458
+    },
+    {
+      "source": "WineBottle|-01.00|+01.65|-02.58",
+      "coordination": "|-01.00|+01.65|-02.58",
+      "relation": "nearby",
+      "target": "Cabinet|-00.73|+02.02|-02.46",
+      "distance": 0.458
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.1208
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1208
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.1552
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1552
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4837
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.4837
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.4243
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.4243
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.4243
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.4243
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.1082
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1082
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.1703
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1703
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.0316
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.0316
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.3008
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.3008
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.1838
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1838
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.22
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.22
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.136
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.136
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.3214
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.3214
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.1063
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1063
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.1063
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.1063
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.01
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.01
+    },
+    {
+      "source": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "coordination": "|-01.98|+00.90|-00.19",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.14
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "CoffeeMachine|-01.98|+00.90|-00.19",
+      "distance": 0.14
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.2864
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.2864
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.4687
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.4687
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.3538
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3538
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.3162
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3162
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.3536
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3536
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.0583
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.0583
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.3932
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3932
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.3437
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3437
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.3126
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3126
+    },
+    {
+      "source": "CounterTop|+00.69|+00.95|-02.48",
+      "coordination": "|+00.69|+00.95|-02.48",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.3413
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "CounterTop|+00.69|+00.95|-02.48",
+      "distance": 0.3413
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.3833
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.3833
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.4549
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4549
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.4974
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4974
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.4528
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4528
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.2335
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.2335
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.4528
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4528
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.2335
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.2335
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.4826
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.4826
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.2766
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.2766
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.368
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.368
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.2879
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.2879
+    },
+    {
+      "source": "CounterTop|-00.08|+01.15|00.00",
+      "coordination": "|-00.08|+01.15|00.00",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.3102
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "CounterTop|-00.08|+01.15|00.00",
+      "distance": 0.3102
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2119
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.2119
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4245
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.4245
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3289
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.3289
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3289
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.3289
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2202
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.2202
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.2828
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.2828
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.1
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.2335
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.2335
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.0632
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.0632
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1208
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.1208
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1992
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.1992
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.211
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.211
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.0361
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.0361
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.0361
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.0361
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.13
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.13
+    },
+    {
+      "source": "CounterTop|-01.87|+00.95|-01.21",
+      "coordination": "|-01.87|+00.95|-01.21",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.0583
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "CounterTop|-01.87|+00.95|-01.21",
+      "distance": 0.0583
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.1803
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.1803
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4569
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.4569
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.1803
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.1803
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4569
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.4569
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.2209
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.2209
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4919
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.4919
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.2555
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.2555
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3561
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.3561
+    },
+    {
+      "source": "CreditCard|-00.46|+01.10|+00.87",
+      "coordination": "|-00.46|+01.10|+00.87",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.0806
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "CreditCard|-00.46|+01.10|+00.87",
+      "distance": 0.0806
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.3905
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.3905
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3905
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.3905
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3905
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.3905
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.1166
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.1166
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.264
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.264
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1404
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.1404
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.2433
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2433
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.2555
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2555
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.2343
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2343
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.2864
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2864
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.3329
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.3329
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.2236
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2236
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.2236
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.2236
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.1581
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.1581
+    },
+    {
+      "source": "DishSponge|-01.94|+00.75|-01.71",
+      "coordination": "|-01.94|+00.75|-01.71",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.1803
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "DishSponge|-01.94|+00.75|-01.71",
+      "distance": 0.1803
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.18
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.18
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.33|-00.20",
+      "distance": 0.33
+    },
+    {
+      "source": "Drawer|-01.56|+00.33|-00.20",
+      "coordination": "|-01.56|+00.33|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.33
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.18
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.18
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.4528
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4528
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.191
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.191
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.3982
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.3982
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.3124
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.3124
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.4162
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4162
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.2879
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.2879
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.4601
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4601
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.4601
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4601
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.4924
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.4924
+    },
+    {
+      "source": "Drawer|-01.56|+00.66|-00.20",
+      "coordination": "|-01.56|+00.66|-00.20",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.3688
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.66|-00.20",
+      "distance": 0.3688
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.27
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.27
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.12
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.12
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.44
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.44
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.06
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.06
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.114
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.114
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.2404
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.2404
+    },
+    {
+      "source": "Drawer|+00.95|+00.83|-02.20",
+      "coordination": "|+00.95|+00.83|-02.20",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.0671
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.83|-02.20",
+      "distance": 0.0671
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.34
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.34
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.15
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.15
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.17
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.17
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.21
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.21
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.3517
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.3517
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.4105
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.4105
+    },
+    {
+      "source": "Drawer|+00.95|+00.56|-02.20",
+      "coordination": "|+00.95|+00.56|-02.20",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.2121
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.56|-02.20",
+      "distance": 0.2121
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.0
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.0
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.4809
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.4809
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.3932
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3932
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.1487
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.1487
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.2818
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.2818
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.2088
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.2088
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.3453
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.3453
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1345
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.1345
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.364
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.364
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.364
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.364
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.4342
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.4342
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|+00.20",
+      "coordination": "|-01.56|+00.84|+00.20",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.2864
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|+00.20",
+      "distance": 0.2864
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.49
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.49
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.17
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.17
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Stool|+00.70|+00.00|-00.51",
+      "distance": 0.333
+    },
+    {
+      "source": "Stool|+00.70|+00.00|-00.51",
+      "coordination": "|+00.70|+00.00|-00.51",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.333
+    },
+    {
+      "source": "Drawer|+00.95|+00.22|-02.20",
+      "coordination": "|+00.95|+00.22|-02.20",
+      "relation": "nearby",
+      "target": "Stool|+00.74|+00.00|+00.56",
+      "distance": 0.3041
+    },
+    {
+      "source": "Stool|+00.74|+00.00|+00.56",
+      "coordination": "|+00.74|+00.00|+00.56",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.22|-02.20",
+      "distance": 0.3041
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.32
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.32
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.06
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.06
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.2102
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.2102
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.2983
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.2983
+    },
+    {
+      "source": "Drawer|+00.95|+00.71|-02.20",
+      "coordination": "|+00.95|+00.71|-02.20",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.0671
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.71|-02.20",
+      "distance": 0.0671
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.38
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.38
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.3812
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.3812
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Stool|+00.70|+00.00|-00.51",
+      "distance": 0.4632
+    },
+    {
+      "source": "Stool|+00.70|+00.00|-00.51",
+      "coordination": "|+00.70|+00.00|-00.51",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.4632
+    },
+    {
+      "source": "Drawer|+00.95|+00.39|-02.20",
+      "coordination": "|+00.95|+00.39|-02.20",
+      "relation": "nearby",
+      "target": "Stool|+00.74|+00.00|+00.56",
+      "distance": 0.4429
+    },
+    {
+      "source": "Stool|+00.74|+00.00|+00.56",
+      "coordination": "|+00.74|+00.00|+00.56",
+      "relation": "nearby",
+      "target": "Drawer|+00.95|+00.39|-02.20",
+      "distance": 0.4429
+    },
+    {
+      "source": "Drawer|-01.56|+00.33|-00.20",
+      "coordination": "|-01.56|+00.33|-00.20",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.4808
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.33|-00.20",
+      "distance": 0.4808
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.4809
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.4809
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.3932
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3932
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.1487
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.1487
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.2818
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.2818
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.2088
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.2088
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.3453
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.3453
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1345
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.1345
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.364
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.364
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.364
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.364
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.4342
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.4342
+    },
+    {
+      "source": "Drawer|-01.56|+00.84|-00.20",
+      "coordination": "|-01.56|+00.84|-00.20",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.2864
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Drawer|-01.56|+00.84|-00.20",
+      "distance": 0.2864
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.1487
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.1487
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1204
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.1204
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.3406
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.3406
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.2802
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2802
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.2941
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2941
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.201
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.201
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.3985
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.3985
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.2126
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2126
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.2126
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2126
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.103
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.103
+    },
+    {
+      "source": "Egg|-02.04|+00.81|+01.24",
+      "coordination": "|-02.04|+00.81|+01.24",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.2193
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Egg|-02.04|+00.81|+01.24",
+      "distance": 0.2193
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.201
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.201
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.4657
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.4657
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.3453
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.3453
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.3901
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.3901
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1345
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.1345
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.4904
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.4904
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.2571
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.2571
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.2571
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.2571
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.1603
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.1603
+    },
+    {
+      "source": "Faucet|-02.15|+00.91|-01.50",
+      "coordination": "|-02.15|+00.91|-01.50",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.3102
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Faucet|-02.15|+00.91|-01.50",
+      "distance": 0.3102
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.1581
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.1581
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.2642
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.2642
+    },
+    {
+      "source": "Fork|+00.95|+00.77|-02.37",
+      "coordination": "|+00.95|+00.77|-02.37",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.03
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Fork|+00.95|+00.77|-02.37",
+      "distance": 0.03
+    },
+    {
+      "source": "Fridge|-02.10|+00.00|+01.07",
+      "coordination": "|-02.10|+00.00|+01.07",
+      "relation": "nearby",
+      "target": "GarbageCan|-01.94|00.00|+02.03",
+      "distance": 0.16
+    },
+    {
+      "source": "GarbageCan|-01.94|00.00|+02.03",
+      "coordination": "|-01.94|00.00|+02.03",
+      "relation": "nearby",
+      "target": "Fridge|-02.10|+00.00|+01.07",
+      "distance": 0.16
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.2693
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.2693
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.1612
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1612
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1903
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1903
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1628
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1628
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.2927
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.2927
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.0943
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.0943
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.0943
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.0943
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.0412
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.0412
+    },
+    {
+      "source": "HousePlant|-01.95|+00.89|-02.52",
+      "coordination": "|-01.95|+00.89|-02.52",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.1105
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "HousePlant|-01.95|+00.89|-02.52",
+      "distance": 0.1105
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.32
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.32
+    },
+    {
+      "source": "Kettle|+01.04|+00.90|-02.60",
+      "coordination": "|+01.04|+00.90|-02.60",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.1432
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Kettle|+01.04|+00.90|-02.60",
+      "distance": 0.1432
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.211
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.211
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1253
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.1253
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.4219
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.4219
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.4924
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.4924
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1456
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.1456
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.2691
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.2691
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.2691
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.2691
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.3102
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.3102
+    },
+    {
+      "source": "Knife|-01.70|+00.79|-00.22",
+      "coordination": "|-01.70|+00.79|-00.22",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.178
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Knife|-01.70|+00.79|-00.22",
+      "distance": 0.178
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.086
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.086
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.2532
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.2532
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1552
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.1552
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.09
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.09
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.09
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.09
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.1931
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.1931
+    },
+    {
+      "source": "Lettuce|-01.81|+00.97|-00.94",
+      "coordination": "|-01.81|+00.97|-00.94",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.0762
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Lettuce|-01.81|+00.97|-00.94",
+      "distance": 0.0762
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.3195
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.3195
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1044
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1044
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.1565
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1565
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.1565
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.1565
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.23
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.23
+    },
+    {
+      "source": "Mug|-01.76|+00.90|-00.62",
+      "coordination": "|-01.76|+00.90|-00.62",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.08
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Mug|-01.76|+00.90|-00.62",
+      "distance": 0.08
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.42
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.42
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.37
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.37
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.3401
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.3401
+    },
+    {
+      "source": "Pan|+00.72|+00.90|-02.42",
+      "coordination": "|+00.72|+00.90|-02.42",
+      "relation": "nearby",
+      "target": "Spoon|+00.98|+00.77|-02.29",
+      "distance": 0.2907
+    },
+    {
+      "source": "Spoon|+00.98|+00.77|-02.29",
+      "coordination": "|+00.98|+00.77|-02.29",
+      "relation": "nearby",
+      "target": "Pan|+00.72|+00.90|-02.42",
+      "distance": 0.2907
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.4079
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.4079
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.1649
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1649
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.1649
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1649
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.1304
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.1304
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.246
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.246
+    },
+    {
+      "source": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "coordination": "|-02.06|+01.01|-00.81",
+      "relation": "nearby",
+      "target": "Window|-02.23|+01.43|-01.20",
+      "distance": 0.4531
+    },
+    {
+      "source": "Window|-02.23|+01.43|-01.20",
+      "coordination": "|-02.23|+01.43|-01.20",
+      "relation": "nearby",
+      "target": "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "distance": 0.4531
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.05
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.05
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.0806
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.0806
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.3406
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.3406
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.3406
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.3406
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.3206
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.3206
+    },
+    {
+      "source": "PepperShaker|+00.30|+00.90|-02.47",
+      "coordination": "|+00.30|+00.90|-02.47",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.4804
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "PepperShaker|+00.30|+00.90|-02.47",
+      "distance": 0.4804
+    },
+    {
+      "source": "Pot|-01.22|+00.90|-02.36",
+      "coordination": "|-01.22|+00.90|-02.36",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.441
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Pot|-01.22|+00.90|-02.36",
+      "distance": 0.441
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.2433
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.2433
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.2433
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.2433
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.3314
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.3314
+    },
+    {
+      "source": "Potato|-01.66|+00.93|-02.15",
+      "coordination": "|-01.66|+00.93|-02.15",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.1825
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Potato|-01.66|+00.93|-02.15",
+      "distance": 0.1825
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.0316
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.0316
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.3905
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.3905
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.3905
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.3905
+    },
+    {
+      "source": "SaltShaker|+00.35|+00.90|-02.57",
+      "coordination": "|+00.35|+00.90|-02.57",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.3705
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "SaltShaker|+00.35|+00.90|-02.57",
+      "distance": 0.3705
+    },
+    {
+      "source": "Shelf|+01.75|+00.17|-02.56",
+      "coordination": "|+01.75|+00.17|-02.56",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.38
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.17|-02.56",
+      "distance": 0.38
+    },
+    {
+      "source": "Shelf|+01.75|+00.17|-02.56",
+      "coordination": "|+01.75|+00.17|-02.56",
+      "relation": "nearby",
+      "target": "ShelvingUnit|+01.75|+00.01|-02.56",
+      "distance": 0.16
+    },
+    {
+      "source": "ShelvingUnit|+01.75|+00.01|-02.56",
+      "coordination": "|+01.75|+00.01|-02.56",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.17|-02.56",
+      "distance": 0.16
+    },
+    {
+      "source": "Shelf|+01.75|+00.17|-02.56",
+      "coordination": "|+01.75|+00.17|-02.56",
+      "relation": "nearby",
+      "target": "Statue|+01.96|+00.18|-02.54",
+      "distance": 0.2102
+    },
+    {
+      "source": "Statue|+01.96|+00.18|-02.54",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.17|-02.56",
+      "distance": 0.2102
+    },
+    {
+      "source": "Shelf|+01.75|+00.17|-02.56",
+      "coordination": "|+01.75|+00.17|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.56|+00.56|-02.50",
+      "distance": 0.4338
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.17|-02.56",
+      "distance": 0.4338
+    },
+    {
+      "source": "Shelf|+01.75|+00.17|-02.56",
+      "coordination": "|+01.75|+00.17|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.99|+00.56|-02.49",
+      "distance": 0.4579
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.17|-02.56",
+      "distance": 0.4579
+    },
+    {
+      "source": "Shelf|+01.75|+00.88|-02.56",
+      "coordination": "|+01.75|+00.88|-02.56",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.33
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.88|-02.56",
+      "distance": 0.33
+    },
+    {
+      "source": "Shelf|+01.75|+00.88|-02.56",
+      "coordination": "|+01.75|+00.88|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.56|+00.56|-02.50",
+      "distance": 0.3722
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.88|-02.56",
+      "distance": 0.3722
+    },
+    {
+      "source": "Shelf|+01.75|+00.88|-02.56",
+      "coordination": "|+01.75|+00.88|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.99|+00.56|-02.49",
+      "distance": 0.4
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.88|-02.56",
+      "distance": 0.4
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Statue|+01.96|+00.18|-02.54",
+      "distance": 0.4254
+    },
+    {
+      "source": "Statue|+01.96|+00.18|-02.54",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.4254
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.56|+00.56|-02.50",
+      "distance": 0.1903
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.1903
+    },
+    {
+      "source": "Shelf|+01.75|+00.55|-02.56",
+      "coordination": "|+01.75|+00.55|-02.56",
+      "relation": "nearby",
+      "target": "Vase|+01.99|+00.56|-02.49",
+      "distance": 0.2402
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "nearby",
+      "target": "Shelf|+01.75|+00.55|-02.56",
+      "distance": 0.2402
+    },
+    {
+      "source": "ShelvingUnit|+01.75|+00.01|-02.56",
+      "coordination": "|+01.75|+00.01|-02.56",
+      "relation": "nearby",
+      "target": "Statue|+01.96|+00.18|-02.54",
+      "distance": 0.2702
+    },
+    {
+      "source": "Statue|+01.96|+00.18|-02.54",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "relation": "nearby",
+      "target": "ShelvingUnit|+01.75|+00.01|-02.56",
+      "distance": 0.2702
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.0
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.0
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.114
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.114
+    },
+    {
+      "source": "Sink|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.0922
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "Sink|-01.90|+00.97|-01.50",
+      "distance": 0.0922
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.114
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.114
+    },
+    {
+      "source": "SinkBasin|-01.90|+00.97|-01.50",
+      "coordination": "|-01.90|+00.97|-01.50",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.0922
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "SinkBasin|-01.90|+00.97|-01.50",
+      "distance": 0.0922
+    },
+    {
+      "source": "SoapBottle|-01.99|+00.90|-02.03",
+      "coordination": "|-01.99|+00.90|-02.03",
+      "relation": "nearby",
+      "target": "Toaster|-01.84|+00.90|+00.13",
+      "distance": 0.15
+    },
+    {
+      "source": "Toaster|-01.84|+00.90|+00.13",
+      "coordination": "|-01.84|+00.90|+00.13",
+      "relation": "nearby",
+      "target": "SoapBottle|-01.99|+00.90|-02.03",
+      "distance": 0.15
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4201
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.4201
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4201
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.4201
+    },
+    {
+      "source": "Spatula|+00.38|+00.91|-02.33",
+      "coordination": "|+00.38|+00.91|-02.33",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4011
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Spatula|+00.38|+00.91|-02.33",
+      "distance": 0.4011
+    },
+    {
+      "source": "Statue|+01.96|+00.18|-02.54",
+      "coordination": "|+01.96|+00.18|-02.54",
+      "relation": "nearby",
+      "target": "Vase|+01.99|+00.56|-02.49",
+      "distance": 0.3812
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "nearby",
+      "target": "Statue|+01.96|+00.18|-02.54",
+      "distance": 0.3812
+    },
+    {
+      "source": "Stool|+00.70|+00.00|-00.51",
+      "coordination": "|+00.70|+00.00|-00.51",
+      "relation": "nearby",
+      "target": "Stool|+00.74|+00.00|+00.56",
+      "distance": 0.04
+    },
+    {
+      "source": "Stool|+00.74|+00.00|+00.56",
+      "coordination": "|+00.74|+00.00|+00.56",
+      "relation": "nearby",
+      "target": "Stool|+00.70|+00.00|-00.51",
+      "distance": 0.04
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.0
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.0
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.0412
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.0412
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4518
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.4518
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.37",
+      "coordination": "|-00.47|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.2341
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.37",
+      "distance": 0.2341
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.0
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.0
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.4418
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4418
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.0447
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.0447
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.58",
+      "coordination": "|-00.04|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.4134
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.58",
+      "distance": 0.4134
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.43
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.0412
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.0412
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4518
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.4518
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveBurner|-00.47|+00.92|-02.58",
+      "coordination": "|-00.47|+00.92|-02.58",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.2341
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.47|+00.92|-02.58",
+      "distance": 0.2341
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.4418
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4418
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.0447
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.0447
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.2927
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.1456
+    },
+    {
+      "source": "StoveBurner|-00.04|+00.92|-02.37",
+      "coordination": "|-00.04|+00.92|-02.37",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.4134
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveBurner|-00.04|+00.92|-02.37",
+      "distance": 0.4134
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.46
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.46
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.15
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.15
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.3
+    },
+    {
+      "source": "StoveKnob|-00.48|+00.88|-02.19",
+      "coordination": "|-00.48|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.2751
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.48|+00.88|-02.19",
+      "distance": 0.2751
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.31
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.31
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.16
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.16
+    },
+    {
+      "source": "StoveKnob|-00.02|+00.88|-02.19",
+      "coordination": "|-00.02|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.4522
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.02|+00.88|-02.19",
+      "distance": 0.4522
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.15
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.15
+    },
+    {
+      "source": "StoveKnob|-00.33|+00.88|-02.19",
+      "coordination": "|-00.33|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.2668
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.33|+00.88|-02.19",
+      "distance": 0.2668
+    },
+    {
+      "source": "StoveKnob|-00.18|+00.88|-02.19",
+      "coordination": "|-00.18|+00.88|-02.19",
+      "relation": "nearby",
+      "target": "Tomato|-00.39|+01.14|-00.81",
+      "distance": 0.3342
+    },
+    {
+      "source": "Tomato|-00.39|+01.14|-00.81",
+      "coordination": "|-00.39|+01.14|-00.81",
+      "relation": "nearby",
+      "target": "StoveKnob|-00.18|+00.88|-02.19",
+      "distance": 0.3342
+    },
+    {
+      "source": "Vase|+01.56|+00.56|-02.50",
+      "coordination": "|+01.56|+00.56|-02.50",
+      "relation": "nearby",
+      "target": "Vase|+01.99|+00.56|-02.49",
+      "distance": 0.43
+    },
+    {
+      "source": "Vase|+01.99|+00.56|-02.49",
+      "coordination": "|+01.99|+00.56|-02.49",
+      "relation": "nearby",
+      "target": "Vase|+01.56|+00.56|-02.50",
+      "distance": 0.43
+    }
+  ]
+}

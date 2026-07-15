@@ -1,0 +1,82 @@
+{
+  "query": "I want to use the faucet to fill a bottle.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "Fill a bottle using the faucet",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "faucet",
+      "bottle"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "sink"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "faucet",
+      "fill",
+      "bottle"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49",
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Fill a bottle using the faucet",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Move the bottle to the kitchen sink area.",
+        "related_objects": [
+          "Bottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Fill the bottle with water from the faucet.",
+        "related_objects": [
+          "Bottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of water splashes."
+      },
+      {
+        "task_id": 3,
+        "description": "Return the filled bottle to its original location.",
+        "related_objects": [
+          "Bottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear to avoid tripping."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The bottle is filled with water and returned to its original location."
+  },
+  "assistant_response": "I understand you want to fill a bottle with water from the faucet. I'll make sure to help you move the bottle to the kitchen sink, fill it with water, and return it to where you need it. You can count on me to assist you every step of the way!"
+}

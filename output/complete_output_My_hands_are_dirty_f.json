@@ -1,0 +1,86 @@
+{
+  "query": "My hands are dirty from gardening.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to clean their hands after gardening.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "soap",
+      "water",
+      "towel"
+    ],
+    "desired_locations": [
+      "bathroom",
+      "kitchen",
+      "outdoor sink"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "hands",
+      "dirty",
+      "gardening"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Clean hands after gardening",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the soap bottle from the kitchen.",
+        "related_objects": [
+          "SoapBottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Dispense soap onto the dish sponge.",
+        "related_objects": [
+          "DishSponge",
+          "SoapBottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of slippery surfaces."
+      },
+      {
+        "task_id": 3,
+        "description": "Use the soapy dish sponge to clean hands and then dry them with a paper towel.",
+        "related_objects": [
+          "DishSponge",
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the paper towel is within reach."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "User's hands are clean and dry after gardening."
+  },
+  "assistant_response": "I'm here to help! I understand how messy gardening can get. I'll assist you in cleaning your hands with soap and making sure you feel fresh and comfortable again. Let's get those hands sparkling clean!"
+}

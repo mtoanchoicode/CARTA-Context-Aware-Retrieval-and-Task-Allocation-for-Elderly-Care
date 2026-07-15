@@ -1,0 +1,82 @@
+{
+  "query": "I want to fry some vegetables.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to fry some vegetables.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "frying pan",
+      "vegetables",
+      "cooking oil",
+      "spatula"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "fry",
+      "vegetables"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Spatula|+00.38|+00.91|-02.33",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "PepperShaker|+00.30|+00.90|-02.47",
+      "SaltShaker|+00.35|+00.90|-02.57",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Fry some vegetables",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Gather the vegetables and place them on the cutting board.",
+        "related_objects": [
+          "Tomato"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the cutting area is clean."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the spatula to fry the gathered vegetables in a pan.",
+        "related_objects": [
+          "Spatula"
+        ],
+        "effort": "medium",
+        "safety_notes": "Be cautious of hot surfaces and oil."
+      },
+      {
+        "task_id": 3,
+        "description": "Clean the cooking area and put away any unused ingredients.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure all surfaces are wiped down to prevent slipping."
+      }
+    ],
+    "estimated_duration": "15 minutes",
+    "success_criteria": "Vegetables are fried and cooking area is clean."
+  },
+  "assistant_response": "It's great that you want to fry some vegetables! I'll help you gather the veggies, fry them in the pan, and make sure everything is cleaned up afterwards. Let's make a delicious and nutritious meal together!"
+}

@@ -1,0 +1,77 @@
+{
+  "query": "I want to use the coffee machine for a guest.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "Use the coffee machine to prepare coffee for a guest.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "coffee machine",
+      "coffee",
+      "cups",
+      "water"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "coffee machine",
+      "guest"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare coffee for a guest using the coffee machine.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Ensure the coffee machine is clean and ready for use.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Check for any leftover coffee or residue."
+      },
+      {
+        "task_id": 2,
+        "description": "Fill the coffee machine with water and add coffee grounds.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Handle water carefully to avoid spills."
+      },
+      {
+        "task_id": 3,
+        "description": "Start the coffee machine and wait for the coffee to brew.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area around the coffee machine is clear."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Coffee is brewed and ready for serving."
+  },
+  "assistant_response": "Absolutely, I understand how important it is to make your guest feel welcome. I'll make sure the coffee machine is clean and ready to brew a delicious cup of coffee for your guest. Let's get that coffee brewing for a warm and inviting welcome!"
+}

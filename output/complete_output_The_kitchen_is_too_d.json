@@ -1,0 +1,83 @@
+{
+  "query": "The kitchen is too dark to see what I am cooking.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to see better while cooking in a dark kitchen.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "stressed"
+    },
+    "desired_objects": [
+      "light source",
+      "lamp",
+      "overhead light"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "kitchen",
+      "dark",
+      "cooking"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Kettle|+01.04|+00.90|-02.60",
+      "Spatula|+00.38|+00.91|-02.33",
+      "PaperTowelRoll|-02.06|+01.01|-00.81"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Improve visibility while cooking in a dark kitchen",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Turn on the kettle to provide ambient light in the kitchen.",
+        "related_objects": [
+          "Kettle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the kettle is placed on a stable surface to prevent spills."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the butter knife to cut the apple into slices for better visibility while preparing.",
+        "related_objects": [
+          "Apple",
+          "ButterKnife"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious while using the knife to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Wipe the kitchen counter with a paper towel to clear space for cooking.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the surface is dry after cleaning to prevent slipping."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The kitchen is well-lit, the apple is prepared, and the counter is clean for cooking."
+  },
+  "assistant_response": "I'm sorry to hear the kitchen is too dark for you. I'll turn on the kettle for some extra light, help you slice the apple, and clear some space on the counter for you. I'm here to make your cooking experience easier and more enjoyable!"
+}

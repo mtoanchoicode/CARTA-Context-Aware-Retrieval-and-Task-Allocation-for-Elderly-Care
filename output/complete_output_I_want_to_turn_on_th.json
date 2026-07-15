@@ -1,0 +1,63 @@
+{
+  "query": "I want to turn on the light in the kitchen.",
+  "intent": {
+    "intent_category": "other",
+    "goal_description": "turn on the light in the kitchen",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "light switch",
+      "light bulb"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "turn on",
+      "light",
+      "kitchen"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [],
+    "secondary": [],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "turn on the light in the kitchen",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Approach the light switch in the kitchen.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the path to the switch is clear."
+      },
+      {
+        "task_id": 2,
+        "description": "Activate the light switch to turn on the kitchen light.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be cautious of any obstacles while reaching for the switch."
+      },
+      {
+        "task_id": 3,
+        "description": "Confirm that the kitchen light is on.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "None"
+      }
+    ],
+    "estimated_duration": "1 minute",
+    "success_criteria": "The kitchen light is illuminated."
+  },
+  "assistant_response": "I understand you want to brighten up your kitchen. I'll make sure to turn on the light for you. Let's get that cozy ambiance going!"
+}

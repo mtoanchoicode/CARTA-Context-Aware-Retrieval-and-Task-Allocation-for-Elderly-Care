@@ -1,0 +1,84 @@
+{
+  "query": "I want to fry an egg for breakfast.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to fry an egg for breakfast",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "frying pan",
+      "egg",
+      "spatula",
+      "cooking oil",
+      "plate"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "stove"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "fry",
+      "egg",
+      "breakfast"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Egg|-02.04|+00.81|+01.24",
+      "Spatula|+00.38|+00.91|-02.33",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46"
+    ],
+    "secondary": [
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "PepperShaker|+00.30|+00.90|-02.47",
+      "SaltShaker|+00.35|+00.90|-02.57"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Fry an egg for breakfast",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Gather the egg and spatula from their locations.",
+        "related_objects": [
+          "Egg|-02.04|+00.81|+01.24",
+          "Spatula|+00.38|+00.91|-02.33"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear to avoid accidents."
+      },
+      {
+        "task_id": 2,
+        "description": "Heat a pan and add a small amount of oil or butter (if available) before cracking the egg into the pan.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Be cautious of hot surfaces and oil splatter."
+      },
+      {
+        "task_id": 3,
+        "description": "Once the egg is cooked, use the spatula to transfer it to a plate.",
+        "related_objects": [
+          "Spatula|+00.38|+00.91|-02.33"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the spatula is used carefully to avoid breaking the egg."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "The egg is fried and placed on a plate, ready to eat."
+  },
+  "assistant_response": "I love that idea! I'll help you fry the egg for your breakfast. Let's gather everything we need and get cooking together. You've got this!"
+}

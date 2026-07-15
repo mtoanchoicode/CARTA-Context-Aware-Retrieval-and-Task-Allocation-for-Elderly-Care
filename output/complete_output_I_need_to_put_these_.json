@@ -1,0 +1,81 @@
+{
+  "query": "I need to put these heavy groceries away.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "Put heavy groceries away",
+    "user_state": {
+      "physical": "tired",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "groceries",
+      "storage containers",
+      "shelves"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "pantry",
+      "refrigerator"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "heavy",
+      "groceries",
+      "put away"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Bottle|+01.54|+00.89|-02.54",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Put heavy groceries away",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the kitchen cabinet doors to prepare for putting away groceries.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure no obstacles are in the way of the cabinet doors."
+      },
+      {
+        "task_id": 2,
+        "description": "Carefully place the WineBottle and Bottle into the opened cabinet.",
+        "related_objects": [
+          "WineBottle|-01.00|+01.65|-02.58",
+          "Bottle|+01.54|+00.89|-02.54"
+        ],
+        "effort": "medium",
+        "safety_notes": "Lift with both hands and ensure a firm grip to avoid dropping."
+      },
+      {
+        "task_id": 3,
+        "description": "Close the cabinet doors after the groceries are put away.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Check that no fingers or objects are in the way before closing."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "All heavy groceries are safely stored in the cabinet with doors closed."
+  },
+  "assistant_response": "I understand that putting away heavy groceries can be tiring. I'll help you by opening the kitchen cabinet doors and carefully placing the groceries inside. You're doing a great job taking care of things, and I'm here to support you every step of the way!"
+}

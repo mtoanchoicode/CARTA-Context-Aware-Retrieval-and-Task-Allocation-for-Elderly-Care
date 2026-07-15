@@ -1,0 +1,15 @@
+# Generated artifacts & Evaluation files
+evaluation_summary.csv
+evaluation_results.json
+graph_retrieval_output.json
+query_intent_results.json
+baseline_eval.py
+
+# Large 3rd-party datasets
+eval_retrieval/
+eval_retrieval/
+
+# Secrets
+.env
+__pycache__/
+*.pyc

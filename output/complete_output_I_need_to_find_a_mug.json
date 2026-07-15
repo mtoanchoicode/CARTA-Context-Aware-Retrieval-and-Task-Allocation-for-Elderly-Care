@@ -1,0 +1,73 @@
+{
+  "query": "I need to find a mug for my herbal tea.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "Find a mug for herbal tea",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "mug"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "store"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "mug",
+      "herbal tea"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Spoon|+00.98|+00.77|-02.29"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Find a mug for herbal tea",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Search the kitchen for a mug suitable for herbal tea.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Retrieve the found mug and check for cleanliness.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Handle the mug carefully to avoid breakage."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the mug on the kitchen counter for easy access.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the counter is clear to prevent spills."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "A clean mug is placed on the kitchen counter, ready for use."
+  },
+  "assistant_response": "I understand how important it is to have the perfect mug for your herbal tea. I'll search the kitchen for a suitable mug, make sure it's clean, and place it on the counter for you. Let's make sure you have everything you need for a cozy tea time!"
+}

@@ -1,0 +1,79 @@
+{
+  "query": "I want to make a fresh cup of coffee.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "make a fresh cup of coffee",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "coffee maker",
+      "coffee beans",
+      "water",
+      "mug"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "coffee station"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "make",
+      "fresh",
+      "cup",
+      "coffee"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "make a fresh cup of coffee",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Ensure the coffee maker is clean and ready for use.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Check for any leftover coffee or debris."
+      },
+      {
+        "task_id": 2,
+        "description": "Fill the coffee maker with water and add coffee grounds.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Handle water carefully to avoid spills."
+      },
+      {
+        "task_id": 3,
+        "description": "Start the coffee maker and wait for the coffee to brew.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Stay nearby to monitor the brewing process."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "A fresh cup of coffee is brewed and ready to serve."
+  },
+  "assistant_response": "I understand how a fresh cup of coffee can brighten your day! I'll help you prepare it step by step, making sure everything is just right for you. Enjoy the process, and feel free to ask if you need any assistance along the way!"
+}

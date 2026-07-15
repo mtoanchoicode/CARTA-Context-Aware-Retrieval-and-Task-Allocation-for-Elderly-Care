@@ -1,0 +1,75 @@
+{
+  "query": "I need to put the clean dishes in the cupboard.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to put clean dishes in the cupboard.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "dishes"
+    ],
+    "desired_locations": [
+      "cupboard"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "put",
+      "clean",
+      "dishes",
+      "cupboard"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Bread|-00.52|+01.17|-00.03",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Put clean dishes in the cupboard",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the cupboard door to prepare for placing dishes inside.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area around the cupboard is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Carefully place the clean dishes into the cupboard.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Handle dishes gently to avoid breakage."
+      },
+      {
+        "task_id": 3,
+        "description": "Close the cupboard door after all dishes are placed inside.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure hands are clear of the door when closing."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "All clean dishes are securely placed in the cupboard and the door is closed."
+  },
+  "assistant_response": "I understand that you're about to tackle putting away the clean dishes. I'll guide you through opening the cupboard, placing the dishes inside, and closing the door. You've got this, and I'm here to assist every step of the way!"
+}

@@ -1,0 +1,78 @@
+{
+  "query": "I want to put the butter away in the fridge.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to store butter in the fridge.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "butter",
+      "container"
+    ],
+    "desired_locations": [
+      "fridge"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "put",
+      "butter",
+      "away",
+      "fridge"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Store butter in the fridge",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the fridge door to prepare for storing the butter.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the area around the fridge is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the butter knife to cut the butter into manageable pieces if necessary.",
+        "related_objects": [
+          "ButterKnife|-00.41|+01.11|-00.46"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the knife carefully to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the butter in the fridge after cutting.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the butter is placed on a stable shelf."
+      }
+    ],
+    "estimated_duration": "3 minutes",
+    "success_criteria": "The butter is safely stored in the fridge."
+  },
+  "assistant_response": "I understand you want to put the butter away in the fridge. I'll help you with that - we'll open the fridge, cut the butter if needed, and safely store it inside. Let's make sure everything is organized and easy for you!"
+}

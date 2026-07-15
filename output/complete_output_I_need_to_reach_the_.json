@@ -1,0 +1,64 @@
+{
+  "query": "I need to reach the top shelf in the kitchen.",
+  "intent": {
+    "intent_category": "other",
+    "goal_description": "Reach the top shelf in the kitchen",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "step stool",
+      "ladder",
+      "kitchen tools"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "reach",
+      "top shelf",
+      "kitchen"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [],
+    "secondary": [],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Assist user in reaching the top shelf in the kitchen",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Ensure the kitchen area is clear of obstacles to prevent tripping hazards.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Clearing the area reduces risk of accidents."
+      },
+      {
+        "task_id": 2,
+        "description": "Retrieve a step stool from the storage area to safely reach the top shelf.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Ensure the step stool is stable before use."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the step stool securely in the kitchen and assist the user in using it to reach the top shelf.",
+        "related_objects": [],
+        "effort": "medium",
+        "safety_notes": "Monitor user for stability while on the stool."
+      }
+    ],
+    "estimated_duration": "10 minutes",
+    "success_criteria": "User successfully retrieves items from the top shelf without any accidents."
+  },
+  "assistant_response": "I understand needing to reach the top shelf can be challenging. I'll make sure to assist you in safely using a step stool to reach it. Your safety and wellbeing are important to me!"
+}

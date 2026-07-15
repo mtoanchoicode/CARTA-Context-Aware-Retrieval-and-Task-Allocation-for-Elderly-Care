@@ -1,0 +1,86 @@
+{
+  "query": "I want to eat a potato for lunch.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to eat a potato for lunch.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "potato",
+      "cooking utensils",
+      "seasoning",
+      "plate"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "medium",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "eat",
+      "potato",
+      "lunch"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Potato|-01.66|+00.93|-02.15",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare a potato for lunch",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Clean the potato using the DishSponge to remove any dirt.",
+        "related_objects": [
+          "Potato",
+          "DishSponge"
+        ],
+        "effort": "medium",
+        "safety_notes": "Ensure the sponge is clean to avoid contamination."
+      },
+      {
+        "task_id": 2,
+        "description": "Cut the potato into halves using the ButterKnife.",
+        "related_objects": [
+          "Potato",
+          "ButterKnife"
+        ],
+        "effort": "medium",
+        "safety_notes": "Handle the knife carefully to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the cut potato in a pot for boiling.",
+        "related_objects": [
+          "Potato"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the pot is stable on the stove."
+      }
+    ],
+    "estimated_duration": "15 minutes",
+    "success_criteria": "The potato is cleaned, cut, and placed in a pot, ready for cooking."
+  },
+  "assistant_response": "It's great to hear that you're planning to have a potato for lunch! I'll assist you in cleaning, cutting, and boiling the potato so you can enjoy a delicious meal. Let's get started on preparing that tasty dish together!"
+}

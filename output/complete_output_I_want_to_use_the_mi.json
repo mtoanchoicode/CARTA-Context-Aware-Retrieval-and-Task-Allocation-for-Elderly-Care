@@ -1,0 +1,80 @@
+{
+  "query": "I want to use the microwave to melt butter.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to melt butter using the microwave.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "microwave",
+      "butter",
+      "microwave-safe container"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "microwave",
+      "melt",
+      "butter"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Egg|-02.04|+00.81|+01.24",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Melt butter using the microwave",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the butter and place it on a microwave-safe plate.",
+        "related_objects": [
+          "ButterKnife"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the butter is not in its original packaging before placing it in the microwave."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the plate with butter in the microwave and set the timer for 30 seconds.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the microwave door is closed properly before starting."
+      },
+      {
+        "task_id": 3,
+        "description": "Check the butter after 30 seconds and stir if necessary. If not melted, add additional time in 10-second increments until melted.",
+        "related_objects": [
+          "ButterKnife"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of hot surfaces and melted butter."
+      }
+    ],
+    "estimated_duration": "2 minutes",
+    "success_criteria": "Butter is fully melted and ready for use."
+  },
+  "assistant_response": "I understand you want to melt butter in the microwave. I'll guide you through the steps to ensure it's done just right. You've got this!"
+}

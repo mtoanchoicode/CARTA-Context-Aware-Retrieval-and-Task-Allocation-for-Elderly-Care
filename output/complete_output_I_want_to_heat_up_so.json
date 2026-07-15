@@ -1,0 +1,76 @@
+{
+  "query": "I want to heat up some leftovers from last night.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "heat up leftovers from last night",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "microwave",
+      "oven",
+      "plate"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "heat up",
+      "leftovers",
+      "last night"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Egg|-02.04|+00.81|+01.24",
+      "Fork|+00.95|+00.77|-02.37"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "Potato|-01.66|+00.93|-02.15"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "heat up leftovers from last night",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the refrigerator to access the leftovers.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the refrigerator door is fully opened to avoid pinching."
+      },
+      {
+        "task_id": 2,
+        "description": "Retrieve the leftovers from the refrigerator and place them in the microwave.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be careful not to drop the container."
+      },
+      {
+        "task_id": 3,
+        "description": "Heat the leftovers in the microwave for the appropriate time.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the microwave is set correctly to avoid overheating."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Leftovers are heated and ready to eat."
+  },
+  "assistant_response": "Of course! I'm here to help you heat up those delicious leftovers from last night. Let's get them warmed up and ready for you to enjoy. Just let me know if you need any assistance along the way."
+}

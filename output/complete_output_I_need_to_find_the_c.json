@@ -1,0 +1,72 @@
+{
+  "query": "I need to find the cabinet to hide the snacks.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "Find a cabinet to hide snacks",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "cabinet",
+      "snacks"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "pantry"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "cabinet",
+      "hide",
+      "snacks"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54"
+    ],
+    "secondary": [
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49",
+      "Statue|+01.96|+00.18|-02.54"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Find a cabinet to hide snacks",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Open the kitchen cabinet doors to check for available space to hide snacks.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure no items fall out when opening the cabinet."
+      },
+      {
+        "task_id": 2,
+        "description": "Clear any unnecessary items from the cabinet, if needed, to create space for snacks.",
+        "related_objects": [
+          "Bottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of sharp edges when moving items."
+      },
+      {
+        "task_id": 3,
+        "description": "Place the snacks inside the cabinet securely.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure snacks are placed in a way that they won't fall out."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Snacks are successfully hidden in the cabinet without any items obstructing the space."
+  },
+  "assistant_response": "I understand wanting to have a special spot for your snacks. Let's work together to find the perfect hiding spot in the cabinet just for them. I'm here to help make sure everything is organized and cozy for you!"
+}

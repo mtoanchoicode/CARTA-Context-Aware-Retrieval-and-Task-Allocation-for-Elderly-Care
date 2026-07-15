@@ -1,0 +1,85 @@
+{
+  "query": "I want to make a sandwich with butter.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to make a sandwich with butter",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "bread",
+      "butter",
+      "knife",
+      "plate"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "make",
+      "sandwich",
+      "butter"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bread|-00.52|+01.17|-00.03",
+      "Knife|-01.70|+00.79|-00.22",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Apple|-00.47|+01.15|+00.48",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Prepare a sandwich with butter",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Take the knife and spread butter on a slice of bread.",
+        "related_objects": [
+          "Knife",
+          "Butter"
+        ],
+        "effort": "low",
+        "safety_notes": "Be careful with the knife while spreading."
+      },
+      {
+        "task_id": 2,
+        "description": "Place another slice of bread on top to complete the sandwich.",
+        "related_objects": [
+          "Bread"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the sandwich is stable."
+      },
+      {
+        "task_id": 3,
+        "description": "Clean the knife with the dish sponge after use.",
+        "related_objects": [
+          "DishSponge"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the knife carefully while cleaning."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The sandwich is prepared and the knife is cleaned."
+  },
+  "assistant_response": "I understand you're looking to make a sandwich with butter. I'll guide you through the steps to create a delicious sandwich with butter and help you along the way. Let's make this sandwich together!"
+}

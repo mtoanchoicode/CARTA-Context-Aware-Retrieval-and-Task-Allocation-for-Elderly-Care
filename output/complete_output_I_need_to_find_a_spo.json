@@ -1,0 +1,81 @@
+{
+  "query": "I need to find a spoon for my soup.",
+  "intent": {
+    "intent_category": "eat_drink",
+    "goal_description": "Find a spoon for soup",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "spoon"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "find",
+      "spoon",
+      "soup"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Spoon|+00.98|+00.77|-02.29",
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Kettle|+01.04|+00.90|-02.60",
+      "PepperShaker|+00.30|+00.90|-02.47",
+      "SaltShaker|+00.35|+00.90|-02.57",
+      "Spatula|+00.38|+00.91|-02.33",
+      "Book|+00.15|+01.10|+00.62"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Find a spoon for soup",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Navigate to the kitchen and locate the spoon.",
+        "related_objects": [
+          "Spoon"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear of obstacles."
+      },
+      {
+        "task_id": 2,
+        "description": "Pick up the spoon and check for cleanliness.",
+        "related_objects": [
+          "Spoon"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the spoon carefully to avoid dropping."
+      },
+      {
+        "task_id": 3,
+        "description": "Return to the user with the spoon.",
+        "related_objects": [
+          "Spoon"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear and navigate slowly."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The robot successfully delivers a clean spoon to the user."
+  },
+  "assistant_response": "I understand how important it is to have everything you need for your soup. I'll make sure to find a clean spoon for you in the kitchen and bring it to you right away. Don't worry, I've got you covered!"
+}

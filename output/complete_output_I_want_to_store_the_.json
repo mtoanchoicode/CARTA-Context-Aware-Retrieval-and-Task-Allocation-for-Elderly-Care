@@ -1,0 +1,80 @@
+{
+  "query": "I want to store the leftovers in the fridge.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to store leftovers in the fridge.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "leftovers",
+      "containers",
+      "fridge"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "fridge"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "store",
+      "leftovers",
+      "fridge"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Store leftovers in the fridge",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Clean the surface where the leftovers will be placed using the DishSponge and SoapBottle.",
+        "related_objects": [
+          "DishSponge",
+          "SoapBottle"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the surface is dry before placing items on it."
+      },
+      {
+        "task_id": 2,
+        "description": "Place the leftovers into appropriate containers and securely close them.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be careful not to overfill the containers."
+      },
+      {
+        "task_id": 3,
+        "description": "Open the fridge door and store the containers with leftovers inside.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Ensure the fridge is not overcrowded to maintain airflow."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Leftovers are cleanly stored in the fridge without spillage."
+  },
+  "assistant_response": "It's great that you're taking care of your leftovers! I'll make sure everything is clean and safe before storing them in the fridge. You're doing a wonderful job at being mindful of food safety."
+}

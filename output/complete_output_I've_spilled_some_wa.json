@@ -1,0 +1,84 @@
+{
+  "query": "I've spilled some water on the kitchen counter.",
+  "intent": {
+    "intent_category": "clean_organize",
+    "goal_description": "User wants to clean up the spilled water on the kitchen counter.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "cloth",
+      "sponge",
+      "paper towels"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "counter"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": false,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "spilled",
+      "water",
+      "kitchen",
+      "counter"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "DishSponge|-01.94|+00.75|-01.71",
+      "PaperTowelRoll|-02.06|+01.01|-00.81",
+      "SoapBottle|-01.99|+00.90|-02.03",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Book|+00.15|+01.10|+00.62",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Clean up the spilled water on the kitchen counter",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the Dish Sponge from its location to start cleaning the spill.",
+        "related_objects": [
+          "DishSponge"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the sponge is clean before use."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the Dish Sponge to wipe up the spilled water on the kitchen counter.",
+        "related_objects": [
+          "DishSponge"
+        ],
+        "effort": "low",
+        "safety_notes": "Be cautious of any remaining water to avoid slipping."
+      },
+      {
+        "task_id": 3,
+        "description": "Use Paper Towels to dry the area after wiping up the spill.",
+        "related_objects": [
+          "PaperTowelRoll"
+        ],
+        "effort": "low",
+        "safety_notes": "Dispose of the used paper towels properly."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "The kitchen counter is dry and free of any spilled water."
+  },
+  "assistant_response": "Oh no, I'm sorry to hear about the spilled water on the kitchen counter! Don't worry, I'll help you out by getting the Dish Sponge to clean it up and then we can use some Paper Towels to dry the area. I'm here to support you through this little mishap."
+}

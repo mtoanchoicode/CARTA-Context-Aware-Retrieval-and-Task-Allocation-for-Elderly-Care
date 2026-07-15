@@ -1,0 +1,75 @@
+{
+  "query": "I'm tired of standing while waiting for the kettle.",
+  "intent": {
+    "intent_category": "relax_rest",
+    "goal_description": "User wants to sit down while waiting for the kettle to boil.",
+    "user_state": {
+      "physical": "tired",
+      "emotional": "neutral"
+    },
+    "desired_objects": [
+      "chair",
+      "stool"
+    ],
+    "desired_locations": [
+      "kitchen",
+      "dining area"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": true,
+      "time_sensitive": true,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "tired",
+      "standing",
+      "waiting",
+      "kettle"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Book|+00.15|+01.10|+00.62"
+    ],
+    "secondary": [
+      "Apple|-00.47|+01.15|+00.48",
+      "Bread|-00.52|+01.17|-00.03",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "User wants to sit down while waiting for the kettle to boil.",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the book from the kitchen and place it on the table.",
+        "related_objects": [
+          "Book"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the path is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Prepare the kettle for boiling water.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Check that the kettle is placed securely on the stove."
+      },
+      {
+        "task_id": 3,
+        "description": "Wait while the kettle boils, and when ready, sit down with the book.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Be cautious of hot surfaces when handling the kettle."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "User is seated with the book while the kettle is boiling."
+  },
+  "assistant_response": "I understand how tiring it can be to stand while waiting for the kettle. I'll help you by setting up the kettle and bringing you a book to enjoy while it boils. You deserve a moment to relax and unwind."
+}

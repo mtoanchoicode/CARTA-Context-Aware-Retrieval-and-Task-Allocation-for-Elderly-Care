@@ -1,0 +1,81 @@
+{
+  "query": "I want to make some toast for my grandkids.",
+  "intent": {
+    "intent_category": "prepare_food",
+    "goal_description": "User wants to make toast for their grandkids.",
+    "user_state": {
+      "physical": "neutral",
+      "emotional": "happy"
+    },
+    "desired_objects": [
+      "toaster",
+      "bread",
+      "butter",
+      "jam"
+    ],
+    "desired_locations": [
+      "kitchen"
+    ],
+    "constraints": {
+      "effort_level": "low",
+      "safety_sensitive": true,
+      "time_sensitive": false,
+      "quiet_needed": false
+    },
+    "keywords": [
+      "make",
+      "toast",
+      "grandkids"
+    ]
+  },
+  "retrieved_objects": {
+    "primary": [
+      "Bread|-00.52|+01.17|-00.03",
+      "Apple|-00.47|+01.15|+00.48",
+      "ButterKnife|-00.41|+01.11|-00.46",
+      "Fork|+00.95|+00.77|-02.37",
+      "Lettuce|-01.81|+00.97|-00.94"
+    ],
+    "secondary": [
+      "Book|+00.15|+01.10|+00.62",
+      "CreditCard|-00.46|+01.10|+00.87",
+      "Tomato|-00.39|+01.14|-00.81",
+      "Kettle|+01.04|+00.90|-02.60",
+      "Spatula|+00.38|+00.91|-02.33"
+    ],
+    "location": "Kitchen"
+  },
+  "task_list": {
+    "goal": "Make toast for grandkids",
+    "tasks": [
+      {
+        "task_id": 1,
+        "description": "Retrieve the bread from the storage area.",
+        "related_objects": [
+          "Bread"
+        ],
+        "effort": "low",
+        "safety_notes": "Ensure the area is clear to avoid tripping."
+      },
+      {
+        "task_id": 2,
+        "description": "Use the butter knife to spread butter on the bread.",
+        "related_objects": [
+          "ButterKnife"
+        ],
+        "effort": "low",
+        "safety_notes": "Handle the butter knife carefully to avoid cuts."
+      },
+      {
+        "task_id": 3,
+        "description": "Toast the buttered bread until golden brown.",
+        "related_objects": [],
+        "effort": "low",
+        "safety_notes": "Monitor the toaster to prevent burning."
+      }
+    ],
+    "estimated_duration": "5 minutes",
+    "success_criteria": "Toast is prepared and ready to serve to the grandkids."
+  },
+  "assistant_response": "That's so sweet of you to make toast for your grandkids! I'll help you retrieve the bread, spread butter on it, and make sure it's perfectly toasted for them. Your grandkids are lucky to have you looking out for them!"
+}
